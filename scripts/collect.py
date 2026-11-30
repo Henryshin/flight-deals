@@ -58,6 +58,9 @@ RETURN_SCAN = os.environ.get("RETURN_SCAN", "1") == "1"
 BASELINE_REFRESH_HOURS = 20
 # 연속 이 횟수만큼 차단/동의 페이지가 나오면 런을 조기 중단 (예산 낭비 방지).
 BLOCKED_ABORT_STREAK = 5
+# 구글 일시 오류(google_error)가 이만큼 연속이면 브라우저를 새로 띄운다 (쿠키 초기화).
+# 2026-12-01 실측: 한 브라우저로 4시간 조회한 런은 성공률 7%, 새 브라우저 단일 노선 런은 78%.
+GOOGLE_ERROR_RESTART_STREAK = 3
 # 주말 경계 앵커 후보: 연휴 구간 밖으로 이만큼(일)까지 출발/귀국을 밀어, 인접 주말이
 # 여행 기간 '안'에 들어오는 일정을 탐색한다 (6일 = 어느 요일이든 직전/직후 주말에 닿는 거리).
 EDGE_EXTEND_DAYS = 6
@@ -549,6 +552,8 @@ def main():
     skipped = set()
     total_rows = 0
     blocked_streak = 0
+    gerr_streak = 0
+    n_restarts = 0
     aborted_blocked = False
 
     # 실행 전체가 브라우저 하나를 재사용 (쿼리마다 크로미움 기동 비용을 내지 않음).
@@ -631,6 +636,12 @@ def main():
                             break
                     else:
                         blocked_streak = 0
+                    gerr_streak = gerr_streak + 1 if st == "google_error" else 0
+                    if gerr_streak >= GOOGLE_ERROR_RESTART_STREAK:
+                        n_restarts += 1
+                        print(f"  구글 오류 {gerr_streak}회 연속 -> 브라우저 새로 시작 (누적 {n_restarts}회)")
+                        session.restart()
+                        gerr_streak = 0
                     if st != "ok":
                         last_detail = result.get("detail") or st
                         print(f"  {origin}->{destination} {depart}~{return_}: {st} ({last_detail})")
@@ -681,7 +692,7 @@ def main():
 
     if skipped:
         print(f"예산/차단으로 건너뜀: {', '.join(sorted(skipped))}")
-    print(f"{total_rows}건 저장 완료")
+    print(f"{total_rows}건 저장 완료 (구글 오류로 브라우저 재시작 {n_restarts}회)")
 
 
 if __name__ == "__main__":

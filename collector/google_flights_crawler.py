@@ -147,9 +147,10 @@ BLOCKED_MARKERS = ("비정상적인 트래픽", "unusual traffic", "recaptcha", 
 # 2026-12-01 실측: 미국 러너에서 구글이 간헐적으로 "죄송합니다. 오류가 발생했습니다. 새로고침"
 # 화면을 띄운다 (li 13개, ₩ 없음). 예전엔 이걸 parse_zero(구조 변경)로 오분류하고 결과 대기
 # 20초를 매번 다 써서, 런 시간 예산이 바닥나 노선 대부분이 skipped_budget 이 됐다.
-# 새로고침하면 대개 정상 결과가 뜬다.
+# 같은 브라우저로 새로고침해선 잘 안 풀리고, 브라우저를 새로 띄우면 성공률이 회복된다
+# (collect.py GOOGLE_ERROR_RESTART_STREAK).
 GOOGLE_ERROR_MARKERS = ("오류가 발생했습니다", "Oops, something went wrong")
-GOOGLE_ERROR_RELOADS = 2       # 오류 화면일 때 새로고침 재시도 횟수
+GOOGLE_ERROR_RELOADS = 1       # 오류 화면일 때 새로고침 재시도 횟수 (12/1 실측: 같은 브라우저 재시도는 잘 안 풀림)
 GOOGLE_ERROR_BACKOFF_MS = 2500  # 재시도 전 대기 (회차마다 배수)
 NO_RESULT_MARKERS = (
     "일치하는 항공편이 없습니다",
