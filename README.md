@@ -22,7 +22,7 @@ scripts/blog_save.py   # result/<날짜>_<도시>/<날짜>_<도시>.md 원고 �
 ../result/              # 저장소 밖. 글 폴더(원고+발행용 파일)·브리핑·원장 (BLOG_RESULT_DIR 로 변경 가능)
 ../publisher/          # 네이버·Threads 발행기 — 별도 private 저장소(Henryshin/flight-deals-publisher)를 형제 폴더에 클론
 .claude/skills/blog-post/  # 글을 쓸 때 따르는 문체·구조 규칙
-.github/workflows/blog-brief.yml  # 매일 07:00 KST 소재 브리핑 (CI 에서는 brief/ 만 커밋)
+.github/workflows/blog-brief.yml  # 매일 07:00 KST 소재 브리핑 (CI 에서는 _brief/ 만 커밋)
 ```
 
 수집과 빌드가 분리되어 있어서:
