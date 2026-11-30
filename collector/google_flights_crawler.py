@@ -522,8 +522,8 @@ class PriceCrawlerSession:
             # 원인 진단용: 러너에서 실제로 뜬 화면 앞부분을 로그에 남긴다 (런당 3회).
             self._diag_left -= 1
             snippet = " | ".join(x.strip() for x in body_text.splitlines() if x.strip())[:600]
-            print(f"[diag parse_zero] url={page.url[:160]}
-[diag body] {snippet}")
+            print(f"[diag parse_zero] url={page.url[:160]}")
+            print(f"[diag body] {snippet}")
         return status, [], detail
 
     def _on_return_screen(self, page):
