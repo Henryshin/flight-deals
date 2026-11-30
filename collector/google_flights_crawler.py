@@ -93,6 +93,8 @@ MULTI_CARRIER_MARKER = "다구간 항공권"
 
 # 결과 li 가 렌더될 때까지 기다리는 셀렉터 (₩ 가격이 붙은 리스트 항목).
 RESULTS_SELECTOR = 'li:has-text("₩")'
+# 결과 또는 구글 오류 화면 중 먼저 뜨는 쪽까지만 기다린다 (오류 화면에서 20초 허비 방지).
+RESULTS_OR_ERROR_SELECTOR = RESULTS_SELECTOR + ', :text("오류가 발생했습니다")'
 RESULTS_TIMEOUT_MS = 20000
 SETTLE_MS = 1500  # 셀렉터 등장 후 나머지 항목이 붙을 짧은 여유
 
@@ -112,6 +114,7 @@ STATUS_BLOCKED = "blocked"       # 비정상 트래픽/캡차 감지
 STATUS_CONSENT = "consent"       # 동의(consent) 페이지에서 벗어나지 못함
 STATUS_TIMEOUT = "timeout"       # 페이지 로드 타임아웃
 STATUS_ERROR = "error"           # 그 외 예외
+STATUS_GOOGLE_ERROR = "google_error"  # 구글이 "오류가 발생했습니다 / 새로고침" 화면을 띄움 (일시 오류)
 # 파싱은 됐지만 금액이 노선 하한 아래라 **그 페이지 결과를 통째로 버림** (아래 가격 타당성 참고)
 STATUS_PRICE_IMPLAUSIBLE = "price_implausible"
 
@@ -141,6 +144,13 @@ CONSENT_BUTTON_SELECTORS = (
     "#L2AGLb",  # 구글 동의 페이지의 'Accept all' 버튼 id
 )
 BLOCKED_MARKERS = ("비정상적인 트래픽", "unusual traffic", "recaptcha", "로봇이 아닙니다")
+# 2026-12-01 실측: 미국 러너에서 구글이 간헐적으로 "죄송합니다. 오류가 발생했습니다. 새로고침"
+# 화면을 띄운다 (li 13개, ₩ 없음). 예전엔 이걸 parse_zero(구조 변경)로 오분류하고 결과 대기
+# 20초를 매번 다 써서, 런 시간 예산이 바닥나 노선 대부분이 skipped_budget 이 됐다.
+# 새로고침하면 대개 정상 결과가 뜬다.
+GOOGLE_ERROR_MARKERS = ("오류가 발생했습니다", "Oops, something went wrong")
+GOOGLE_ERROR_RELOADS = 2       # 오류 화면일 때 새로고침 재시도 횟수
+GOOGLE_ERROR_BACKOFF_MS = 2500  # 재시도 전 대기 (회차마다 배수)
 NO_RESULT_MARKERS = (
     "일치하는 항공편이 없습니다",
     "검색 결과가 없습니다",
@@ -285,6 +295,9 @@ def classify_no_results(page_url: str, body_text: str, li_count: int, saw_price:
     for marker in BLOCKED_MARKERS:
         if marker.lower() in low:
             return STATUS_BLOCKED, f"차단 의심 문구 감지: '{marker}'"
+    for marker in GOOGLE_ERROR_MARKERS:
+        if marker.lower() in low:
+            return STATUS_GOOGLE_ERROR, "구글 일시 오류 화면 ('오류가 발생했습니다') — 새로고침 후에도 지속"
     for marker in NO_RESULT_MARKERS:
         if marker.lower() in low:
             return STATUS_NO_FLIGHTS, "구글이 '결과 없음'을 표시"
@@ -422,7 +435,6 @@ class PriceCrawlerSession:
         self._playwright = None
         self._browser = None
         self._browser_context = None
-        self._diag_left = 3
 
     def __enter__(self):
         self._start()
@@ -486,11 +498,21 @@ class PriceCrawlerSession:
         """페이지를 열고 결과 li 를 파싱. (status, itineraries, detail) 반환."""
         page.goto(url, timeout=timeout_ms)
         self._dismiss_consent(page)
+        for attempt in range(GOOGLE_ERROR_RELOADS + 1):
+            if attempt:
+                page.wait_for_timeout(GOOGLE_ERROR_BACKOFF_MS * attempt)
+                page.reload(timeout=timeout_ms)
+            result = self._parse_loaded(page)
+            if result[0] != STATUS_GOOGLE_ERROR:
+                return result
+        return result
 
-        # 고정 sleep 대신 결과 항목이 나타날 때까지만 대기 -> 쿼리당 수 초 단축,
-        # 늦게 뜨는 페이지도 타임아웃 한도까지 기다려줌.
+    def _parse_loaded(self, page):
+        """로드된 페이지에서 결과 li 를 파싱. (status, itineraries, detail) 반환."""
+        # 고정 sleep 대신 결과 항목(또는 구글 오류 화면)이 나타날 때까지만 대기 ->
+        # 쿼리당 수 초 단축, 늦게 뜨는 페이지도 타임아웃 한도까지 기다려줌.
         try:
-            page.wait_for_selector(RESULTS_SELECTOR, timeout=RESULTS_TIMEOUT_MS)
+            page.wait_for_selector(RESULTS_OR_ERROR_SELECTOR, timeout=RESULTS_TIMEOUT_MS)
             page.wait_for_timeout(SETTLE_MS)
         except Exception:
             pass  # 아래에서 파싱 0건이면 페이지 내용으로 사유를 분류
@@ -518,12 +540,6 @@ class PriceCrawlerSession:
         except Exception:
             pass
         status, detail = classify_no_results(page.url, body_text, li_count, saw_price)
-        if status == STATUS_PARSE_ZERO and self._diag_left > 0:
-            # 원인 진단용: 러너에서 실제로 뜬 화면 앞부분을 로그에 남긴다 (런당 3회).
-            self._diag_left -= 1
-            snippet = " | ".join(x.strip() for x in body_text.splitlines() if x.strip())[:600]
-            print(f"[diag parse_zero] url={page.url[:160]}")
-            print(f"[diag body] {snippet}")
         return status, [], detail
 
     def _on_return_screen(self, page):

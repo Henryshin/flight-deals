@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from collector.google_flights_crawler import (
     STATUS_BLOCKED, STATUS_CONSENT, STATUS_NO_FLIGHTS, STATUS_PARSE_ZERO, STATUS_TIMEOUT,
-    classify_no_results, parse_itinerary,
+    classify_no_results, parse_itinerary, STATUS_GOOGLE_ERROR,
 )
 from holidays import get_holiday_windows
 from scripts.collect import build_baseline_candidates, build_date_candidates, group_routes
@@ -143,6 +143,11 @@ def test_classify_no_results():
     # 리스트 자체가 안 렌더된 페이지(li 0개)는 '구조 변경'이 아니라 로드 실패로 분류
     s, _ = classify_no_results("https://google.com/travel", "빈 페이지", 0, False)
     assert s == STATUS_TIMEOUT
+    # 구글 일시 오류 화면(2026-12-01 실측)은 '구조 변경'이 아니라 google_error.
+    # 화면에 '반환된 결과가 없습니다'도 같이 떠서 no_flights 보다 먼저 판정해야 한다.
+    body = "검색 결과 | 반환된 결과가 없습니다. | 죄송합니다. 오류가 발생했습니다. | 새로고침"
+    s, _ = classify_no_results("https://google.com/travel", body, 13, False)
+    assert s == STATUS_GOOGLE_ERROR
 
 
 def test_date_candidates_short_window_unlocked():
