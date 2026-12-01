@@ -12,7 +12,8 @@ data/collect_status.json  # 노선별 수집 상태/실패 사유 (collect.py가
 scripts/collect.py      # 크롤링 실행 → prices.csv에 append (연휴 + 평시 기준가)
 scripts/build_dashboard_data.py  # prices.csv → docs/data/*.json 생성 (할증률 matrix 포함)
 docs/index.html        # GitHub Pages가 서빙하는 대시보드
-.github/workflows/collect.yml   # 4시간마다 자동 수집하는 cron (data/ 만 커밋)
+.github/workflows/collect.yml   # 4시간마다 자동 수집하는 cron. 러너 3대가 노선을 나눠 동시 수집 → merge 잡이 data/ 만 커밋
+scripts/merge_shards.py         # 병렬 수집 묶음 결과를 data/ 에 합침
 .github/workflows/build.yml     # data/** push 시 docs/data/*.json 재생성·커밋
 tests/test_smoke.py    # 브라우저 없이 도는 스모크 테스트 (python tests/test_smoke.py)
 

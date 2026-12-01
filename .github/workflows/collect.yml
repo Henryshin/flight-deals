@@ -21,9 +21,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 병렬 수집 (2026-12-01): 노선을 3묶음으로 나눠 러너 3대가 동시에 수집한다.
+  # 노선당 ~5분 x 71개 = ~6.5시간이라 러너 한 대(예산 ~4시간)로는 다 못 돌고, 한 러너가
+  # 오래 조회하면 구글이 '비정상적인 트래픽'으로 막는다 (12/1 런: 3시간 뒤 차단, 36개 노선 누락).
+  # 묶음 러너는 커밋하지 않고 결과(shard_out/)만 올리며, merge 잡이 한 번에 합쳐 커밋한다
+  # (각자 커밋하면 collect_status.json 이 merge=ours 로 서로 덮어써진다).
+  # 타겟 수집(only 지정)은 노선 하나라 묶음 하나로만 돈다.
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 280
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(github.event.inputs.only && '[0]' || '[0, 1, 2]') }}
     steps:
       - uses: actions/checkout@v4
 
@@ -40,9 +50,46 @@ jobs:
         run: python scripts/collect.py
         env:
           COLLECT_ONLY: ${{ github.event.inputs.only }}
+          SHARD_INDEX: ${{ matrix.shard }}
+          SHARD_COUNT: ${{ github.event.inputs.only && '1' || '3' }}
+          SHARD_OUT_DIR: shard_out
           # 이 시간(분)을 넘기면 새 쿼리를 시작하지 않고 종료. 수집 순서가
           # stale-first 라 이번에 잘린 노선은 다음 런에서 먼저 수집된다.
           TIME_BUDGET_MIN: "230"
+
+      # 도중에 죽어도 노선 그룹 단위로 이미 남긴 부분 결과는 올린다.
+      - name: Upload shard result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: shard_out/
+          if-no-files-found: ignore
+          retention-days: 3
+
+  merge:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download shard results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+
+      - name: Merge shard results into data/
+        run: |
+          mkdir -p shards
+          # 묶음이 전부 실패해 폴더가 없어도 merge_shards.py 는 빈 결과로 끝난다.
+          python scripts/merge_shards.py shards/*/
 
       # prices.csv 는 merge=union 이라(.gitattributes) 가지치기(삭제)를 별도 워크플로/
       # 스케줄로 돌리면, 동시에 도는 다른 커밋이 union 병합 때 방금 지운 행을 되살릴

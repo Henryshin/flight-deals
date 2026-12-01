@@ -61,6 +61,14 @@ BLOCKED_ABORT_STREAK = 5
 # 구글 일시 오류(google_error)가 이만큼 연속이면 브라우저를 새로 띄운다 (쿠키 초기화).
 # 2026-12-01 실측: 한 브라우저로 4시간 조회한 런은 성공률 7%, 새 브라우저 단일 노선 런은 78%.
 GOOGLE_ERROR_RESTART_STREAK = 3
+# 병렬 수집 (2026-12-01): 노선을 SHARD_COUNT 묶음으로 나눠 러너 여러 대가 동시에 수집한다.
+# 노선당 ~5분 x 71개 = ~6.5시간이라 러너 한 대의 예산(~4시간)으로는 다 못 돌고, 한 러너가
+# 오래 조회하면 구글이 '비정상적인 트래픽'으로 막는다. SHARD_OUT_DIR 를 주면 이번 런의
+# 새 행(rows.csv)과 노선 상태(status.json)를 그 폴더에도 써서, 워크플로의 merge 잡이
+# 모든 묶음을 한 번에 합쳐 커밋한다 (scripts/merge_shards.py).
+SHARD_INDEX = int(os.environ.get("SHARD_INDEX", "0"))
+SHARD_COUNT = max(1, int(os.environ.get("SHARD_COUNT", "1")))
+SHARD_OUT_DIR = os.environ.get("SHARD_OUT_DIR", "")
 # 주말 경계 앵커 후보: 연휴 구간 밖으로 이만큼(일)까지 출발/귀국을 밀어, 인접 주말이
 # 여행 기간 '안'에 들어오는 일정을 탐색한다 (6일 = 어느 요일이든 직전/직후 주말에 닿는 거리).
 EDGE_EXTEND_DAYS = 6
@@ -279,10 +287,25 @@ def migrate_prices_file():
             writer.writerow(row + [""] * pad)
 
 
+def take_shard(specs, index, count):
+    """정렬된 노선 목록을 번갈아 나눠 index 번째 묶음만 돌려준다 (순수 함수).
+
+    stale-first 정렬 뒤에 번갈아 나누므로 묶음마다 '오래된 노선'이 고르게 섞인다.
+    """
+    if count <= 1:
+        return list(specs)
+    return [s for i, s in enumerate(specs) if i % count == index]
+
+
 def append_rows(rows):
     """노선 그룹 하나 분량을 즉시 CSV에 append (중간 크래시에도 부분 보존)."""
     if not rows:
         return
+    if SHARD_OUT_DIR:
+        out = Path(SHARD_OUT_DIR)
+        out.mkdir(parents=True, exist_ok=True)
+        with open(out / "rows.csv", "a", newline="", encoding="utf-8") as f:
+            csv.writer(f).writerows(rows)
     write_header = not PRICES_FILE.exists() or PRICES_FILE.stat().st_size == 0
     with open(PRICES_FILE, "a", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
@@ -539,6 +562,10 @@ def main():
         last_any.get((s[0], s[1]), ""),
         attempts.get(f"{s[0]}-{s[1]}", ""),
     ))
+    if SHARD_COUNT > 1:
+        specs = take_shard(specs, SHARD_INDEX, SHARD_COUNT)
+        print(f"병렬 수집 묶음 {SHARD_INDEX + 1}/{SHARD_COUNT}: 노선 {len(specs)}개 "
+              f"({', '.join(f'{s[0]}-{s[1]}' for s in specs)})")
 
     priority_routes = load_priority_routes()
     if priority_routes:
@@ -689,6 +716,11 @@ def main():
 
     write_collect_status(status_updates)
     write_step_summary(status_updates, skipped)
+    if SHARD_OUT_DIR:
+        out = Path(SHARD_OUT_DIR)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "status.json").write_text(
+            json.dumps(status_updates, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     if skipped:
         print(f"예산/차단으로 건너뜀: {', '.join(sorted(skipped))}")

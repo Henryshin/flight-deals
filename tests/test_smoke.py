@@ -150,6 +150,38 @@ def test_classify_no_results():
     assert s == STATUS_GOOGLE_ERROR
 
 
+def test_take_shard_splits_evenly_without_overlap():
+    from scripts.collect import take_shard
+    specs = list(range(71))
+    parts = [take_shard(specs, i, 3) for i in range(3)]
+    assert sorted(sum(parts, [])) == specs          # 빠짐·중복 없음
+    assert [len(p) for p in parts] == [24, 24, 23]
+    assert parts[0][:3] == [0, 3, 6]                # 오래된 순서가 묶음마다 고르게
+    assert take_shard(specs, 0, 1) == specs
+
+
+def test_merge_shards():
+    import json as _j, tempfile
+    from scripts import merge_shards as M
+    with tempfile.TemporaryDirectory() as d:
+        d = Path(d)
+        prices = d / "prices.csv"; prices.write_bytes(b"h1,h2\r\nold,1\r\n")
+        status = d / "status.json"
+        status.write_text(_j.dumps({"routes": {"ICN-A": {"status": "ok"}, "ICN-B": {"status": "ok"}}}),
+                          encoding="utf-8")
+        for i, (row, st) in enumerate([("a,1", {"ICN-A": {"status": "parse_zero"}}),
+                                       ("b,2", {"ICN-C": {"status": "ok"}})]):
+            sd = d / f"shard-{i}"; sd.mkdir()
+            (sd / "rows.csv").write_bytes(row.encode() + b"\r\n")
+            (sd / "status.json").write_text(_j.dumps(st), encoding="utf-8")
+        (d / "shard-2").mkdir()                    # 결과 없는 묶음도 견딘다
+        n_rows, n_routes = M.merge([d / "shard-0", d / "shard-1", d / "shard-2"], prices, status)
+        assert (n_rows, n_routes) == (2, 2)
+        assert prices.read_bytes() == b"h1,h2\r\nold,1\r\na,1\r\nb,2\r\n"
+        r = _j.loads(status.read_text(encoding="utf-8"))["routes"]
+        assert r["ICN-A"]["status"] == "parse_zero" and r["ICN-B"]["status"] == "ok" and "ICN-C" in r
+
+
 def test_date_candidates_short_window_unlocked():
     """min_nights 가 연휴 길이보다 커도(장거리 노선) 후보가 생성되어야 한다."""
     today = date(2026, 7, 23)
