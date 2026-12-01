@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:08:45+00:00",
+  "updated_at": "2026-12-01T05:19:59+00:00",
   "routes": {
     "ICN-LHR": {
       "status": "skipped_blocked",
@@ -66,12 +66,13 @@
       "last_attempt_at": "2026-12-01T04:08:45+00:00"
     },
     "ICN-NRT": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-01T04:08:45+00:00"
+      "status": "ok",
+      "detail": "",
+      "attempts": 18,
+      "ok": 17,
+      "rows": 19,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-01T05:19:46+00:00"
     },
     "ICN-KIX": {
       "status": "ok",
