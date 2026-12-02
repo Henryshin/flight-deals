@@ -26,6 +26,7 @@ from collector.google_flights_crawler import (
 )
 from holidays import (
     count_free_days, count_leave_days, date_range_candidates, get_holiday_windows,
+    get_weekend_windows,
 )
 
 ROOT = Path(__file__).parent.parent
@@ -56,6 +57,11 @@ NONSTOP_QUERY = os.environ.get("NONSTOP_QUERY", "1") == "1"
 RETURN_SCAN = os.environ.get("RETURN_SCAN", "1") == "1"
 # 평시(비연휴) 기준가 후보는 하루 1회만 수집 (연휴 가성비 지표의 분모).
 BASELINE_REFRESH_HOURS = 20
+# '주말만' 옵션용 평범한 주말 일정 (2026-12-02 사용자 확정: 12주, 하루 1~2번 갱신).
+# 노선마다 WEEKEND_REFRESH_HOURS 에 한 번만 주말 후보를 붙여 4시간 주기 연휴 수집을 덜 잡아먹게 한다.
+WEEKEND_REFRESH_HOURS = float(os.environ.get("WEEKEND_REFRESH_HOURS", "12"))
+WEEKEND_PAIRS_PER_WINDOW = int(os.environ.get("WEEKEND_PAIRS_PER_WINDOW", "2"))
+WEEKEND_SHORT_MAX_NIGHTS = 3  # min_nights 가 이 이하인 가까운 노선은 토~일·금~일·토~월·금~월
 # 연속 이 횟수만큼 차단/동의 페이지가 나오면 런을 조기 중단 (예산 낭비 방지).
 BLOCKED_ABORT_STREAK = 5
 # 구글 일시 오류(google_error)가 이만큼 연속이면 브라우저를 새로 띄운다 (쿠키 초기화).
@@ -234,6 +240,48 @@ def build_date_candidates(min_nights=DEFAULT_TRIP_LENGTH_DAYS, max_pairs=None, t
     return candidates
 
 
+def weekend_window_pairs(window, min_nights, today):
+    """평범한 주말 윈도우 하나의 날짜쌍 후보 (연차 적은 순).
+
+    - 가까운 노선(min_nights <= 3): 토~일(연차0) · 금~일 · 토~월(연차1) · 금~월(연차2).
+    - 먼 노선: 그 주말 토·일을 포함하는 min_nights..min_nights+2 박 일정 중 연차 적은 순.
+    """
+    sat, sun = window["holiday_dates"][0], window["holiday_dates"][-1]
+    fri, mon = window["start"], window["end"]
+    if min_nights <= WEEKEND_SHORT_MAX_NIGHTS:
+        pairs = [(sat, sun), (fri, sun), (sat, mon), (fri, mon)]
+    else:
+        pairs = []
+        for n in range(min_nights, min_nights + 3):
+            d = sun - timedelta(days=n)
+            while d <= sat:
+                pairs.append((d, d + timedelta(days=n)))
+                d += timedelta(days=1)
+        pairs.sort(key=lambda p: (count_leave_days(*p), (p[1] - p[0]).days, p[0]))
+        pairs = pairs[:6]
+    return [p for p in pairs if p[0] > today]
+
+
+def build_weekend_candidates(min_nights=DEFAULT_TRIP_LENGTH_DAYS, today=None, slot=None):
+    """주말 윈도우마다 WEEKEND_PAIRS_PER_WINDOW 개씩 (출발, 귀국, True, 'wk-...') 후보.
+
+    slot(12시간 단위 회전값)으로 시작점을 돌려, 런마다 다른 날짜쌍이 돌아가며 수집되게 한다.
+    """
+    today = today or date.today()
+    if slot is None:
+        slot = int(time.time() // (12 * 3600))
+    out = []
+    for w in get_weekend_windows(today=today):
+        pairs = weekend_window_pairs(w, min_nights, today)
+        if not pairs:
+            continue
+        rot = slot % len(pairs)
+        pairs = pairs[rot:] + pairs[:rot]
+        for d, r in pairs[:WEEKEND_PAIRS_PER_WINDOW]:
+            out.append((d, r, True, w["id"]))
+    return out
+
+
 def build_baseline_candidates(min_nights=DEFAULT_TRIP_LENGTH_DAYS, today=None):
     """평시(비연휴) 기준가용 날짜쌍 2개: 약 4주/9주 뒤 화요일 출발, min_nights 박.
 
@@ -315,14 +363,15 @@ def append_rows(rows):
 
 
 def load_collection_meta():
-    """prices.csv 1회 스캔: (o,d)별 마지막 수집시각 / 마지막 평시(baseline) 수집시각 / 가격 중앙값.
+    """prices.csv 1회 스캔: (o,d)별 마지막 수집시각 / 마지막 평시(baseline) 수집시각 /
+    마지막 주말(wk-) 수집시각 / 가격 중앙값.
 
     stale-first 정렬과 '평시 기준가는 하루 1회만' 게이트, 그리고 가격 단위 검사의 노선 하한
     (price_floor) 에 쓴다.
     """
-    last_any, last_baseline, medians = {}, {}, {}
+    last_any, last_baseline, last_weekend, medians = {}, {}, {}, {}
     if not PRICES_FILE.exists():
-        return last_any, last_baseline, medians
+        return last_any, last_baseline, last_weekend, medians
     with open(PRICES_FILE, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     for row in rows:
@@ -332,8 +381,10 @@ def load_collection_meta():
             last_any[key] = ts
         if row.get("is_holiday_window") == "0" and ts > last_baseline.get(key, ""):
             last_baseline[key] = ts
+        if (row.get("window_id") or "").startswith("wk-") and ts > last_weekend.get(key, ""):
+            last_weekend[key] = ts
     medians = route_medians(rows)
-    return last_any, last_baseline, medians
+    return last_any, last_baseline, last_weekend, medians
 
 
 def load_status_attempts():
@@ -556,7 +607,7 @@ def main():
     # stale-first: 한 번도 시도 안 된 노선 먼저, 그 다음 오래된 순.
     # (예산에 잘린 노선이 다음 런에서 자동으로 앞에 오는 로테이션 효과.
     #  '시도' 시각도 반영해 계속 실패하는 노선이 앞자리를 영구 점유하지 않게 한다.)
-    last_any, last_baseline, route_median = load_collection_meta()
+    last_any, last_baseline, last_weekend, route_median = load_collection_meta()
     attempts = load_status_attempts()
     specs.sort(key=lambda s: max(
         last_any.get((s[0], s[1]), ""),
@@ -618,6 +669,15 @@ def main():
                     if pair not in seen_pairs:
                         seen_pairs.add(pair)
                         candidates.append(cand)
+            # 평범한 주말 일정은 WEEKEND_REFRESH_HOURS 에 한 번 ('주말만' 옵션).
+            hw = hours_since(last_weekend.get((origin, destination), ""))
+            if hw is None or hw >= WEEKEND_REFRESH_HOURS:
+                for mn in nights_variants:
+                    for cand in build_weekend_candidates(mn):
+                        pair = (cand[0], cand[1])
+                        if pair not in seen_pairs:
+                            seen_pairs.add(pair)
+                            candidates.append(cand)
             # 평시 기준가는 하루 1회만 (연휴 가성비 지표의 분모). 박수 변형별로 수집해
             # 각 모니터가 자기 박수(±1)의 기준가를 갖게 한다.
             h = hours_since(last_baseline.get((origin, destination), ""))

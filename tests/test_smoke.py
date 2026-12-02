@@ -1125,6 +1125,56 @@ def test_prune_prices_removes_implausible_rows():
         tmp_path.unlink(missing_ok=True)
 
 
+def test_weekend_windows_skip_holiday_weekends():
+    """평범한 주말만: 금~월 중 공휴일이 끼면 빼고(연휴 윈도우 몫), 12주 범위."""
+    from datetime import date, timedelta
+    import holidays as hol
+    today = date(2026, 12, 2)
+    ws = hol.get_weekend_windows(today=today)
+    ids = [w["id"] for w in ws]
+    assert "wk-2026-12-05" in ids
+    assert "wk-2026-12-26" not in ids  # 12/25(금) 성탄절
+    assert "wk-2027-01-02" not in ids  # 1/1(금) 신정
+    off = set(hol._all_holidays())
+    for w in ws:
+        sat, sun = w["holiday_dates"]
+        assert w["kind"] == "weekend" and sat.weekday() == 5 and sun.weekday() == 6
+        assert w["start"] == sat - timedelta(days=1) and w["end"] == sun + timedelta(days=1)
+        assert not any(d in off for d in (w["start"], sat, sun, w["end"]))
+        assert sat <= today + timedelta(weeks=hol.WEEKEND_WEEKS)
+
+
+def test_weekend_candidates_short_and_long_haul():
+    from datetime import date
+    import scripts.collect as collect
+    import holidays as hol
+    today = date(2026, 12, 2)
+    w = hol.get_weekend_windows(today=today)[0]
+    sat, sun = w["holiday_dates"]
+    short = collect.weekend_window_pairs(w, 3, today)
+    assert short == [(sat, sun), (w["start"], sun), (sat, w["end"]), (w["start"], w["end"])]
+    long_ = collect.weekend_window_pairs(w, 6, today)
+    assert long_ and all(d <= sat and r >= sun and (r - d).days >= 6 for d, r in long_)
+    cands = collect.build_weekend_candidates(3, today=today, slot=0)
+    n_win = len(hol.get_weekend_windows(today=today))
+    assert len(cands) == n_win * collect.WEEKEND_PAIRS_PER_WINDOW
+    assert all(c[2] is True and c[3].startswith("wk-") for c in cands)
+    # slot 이 바뀌면 다른 날짜쌍이 돌아온다 (4개를 2개씩 번갈아)
+    other = collect.build_weekend_candidates(3, today=today, slot=2)
+    assert {c[:2] for c in cands} != {c[:2] for c in other}
+
+
+def test_blog_windows_exclude_weekends():
+    from datetime import date
+    from blog import data as D
+    matrix = {"windows": [
+        {"id": "2027-01-01", "start": "2026-12-31", "end": "2027-01-04", "label": "신정"},
+        {"id": "wk-2027-01-09", "start": "2027-01-08", "end": "2027-01-11", "label": "주말", "kind": "weekend"},
+    ]}
+    ids = [w["id"] for w in D.upcoming_windows(matrix, date(2026, 12, 2))]
+    assert ids == ["2027-01-01"]
+
+
 def main():
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     failed = 0

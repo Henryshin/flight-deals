@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from collector.google_flights_crawler import build_booking_url, split_implausible_rows
 from holidays import (
     KOREAN_HOLIDAYS, count_free_days, count_leave_days, get_holiday_windows,
+    get_weekend_windows,
 )
 
 ROOT = Path(__file__).parent.parent
@@ -394,10 +395,13 @@ def main():
 
     # 연휴 윈도우 (id/label 포함, 진행 중~조회 기간 내만 반환됨)
     windows = get_holiday_windows()
-    known_window_ids = frozenset(w["id"] for w in windows)
+    # 평범한 주말 윈도우 ('주말만' 옵션). matrix 의 windows 에 kind='weekend' 로 함께 싣는다.
+    weekend_windows = get_weekend_windows(today=today)
+    known_window_ids = frozenset(w["id"] for w in windows + weekend_windows)
 
     by_route = defaultdict(list)          # 연휴 시세 행 (status/history/matrix 분자)
     offpeak_by_route = defaultdict(list)  # 평시 기준가 행 (matrix 분모 전용)
+    weekend_by_route = defaultdict(list)  # 평범한 주말(wk-) 행 — 주말 칸 전용, 노선 현황·이력엔 안 섞는다
     last_seen_by_route = {}               # 노선별 마지막 수집시각 (연휴+평시 모두 포함)
     for row in prices:
         row["price"] = int(row["price"])
@@ -413,14 +417,16 @@ def main():
         ts = row.get("collected_at") or ""
         if ts > last_seen_by_route.get(key, ""):
             last_seen_by_route[key] = ts
-        if row["is_holiday_window"]:
+        if row["window_id"].startswith("wk-"):
+            weekend_by_route[key].append(row)
+        elif row["is_holiday_window"]:
             by_route[key].append(row)
         else:
             offpeak_by_route[key].append(row)
 
     routes_status = []
     history = {}
-    matrix_cells = {w["id"]: {} for w in windows}
+    matrix_cells = {w["id"]: {} for w in windows + weekend_windows}
 
     for route in routes:
         key = route_key(route)
@@ -516,6 +522,18 @@ def main():
             if cell:
                 matrix_cells[w["id"]][mid] = cell
 
+        # 주말 칸: 가까운 노선은 1박(토~일)부터, 먼 노선은 자기 min_nights 부터.
+        wk_min = 1 if min_nights <= 3 else min_nights
+        wk_prices = [r for r in weekend_by_route.get(key, []) if _row_nights(r) >= wk_min]
+        for w in weekend_windows:
+            cell = build_matrix_cell(
+                wk_prices, offpeak, max_stops, w, route,
+                today, lookback_start, baseline_lookback_start,
+                known_window_ids=known_window_ids,
+            )
+            if cell:
+                matrix_cells[w["id"]][mid] = cell
+
     windows_out = [
         {
             "id": w["id"],
@@ -523,8 +541,9 @@ def main():
             "start": w["start"].isoformat(),
             "end": w["end"].isoformat(),
             "holiday_dates": [d.isoformat() for d in w["holiday_dates"]],
+            "kind": w.get("kind", "holiday"),
         }
-        for w in windows
+        for w in windows + weekend_windows
     ]
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)

@@ -368,7 +368,7 @@
   }
   function windowLabel(id) {
     const w = gvWindows().find(x => x.id === id);
-    const m = /^\d{4}-(\d{2})-(\d{2})/.exec(id) || null;
+    const m = /^\d{4}-(\d{2})-(\d{2})/.exec(String(id || '').replace(/^wk-/, '')) || null;
     const dateTxt = m ? `${parseInt(m[1], 10)}/${parseInt(m[2], 10)} ` : '';
     return dateTxt + (w ? (w.label || '') : id);
   }

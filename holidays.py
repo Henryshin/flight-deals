@@ -222,6 +222,37 @@ def get_holiday_windows(bridge_days=1, lookahead_days=550):
     return [w for w in windows if w["end"] >= today and w["start"] <= horizon]
 
 
+WEEKEND_WEEKS = 12  # '주말만' 옵션이 보는 기간 (2026-12-02 사용자 확정: 12주)
+
+
+def get_weekend_windows(weeks=WEEKEND_WEEKS, today=None):
+    """공휴일이 끼지 않은 평범한 주말 구간 ('주말만' 옵션, 2026-12-02 사용자 요청).
+
+    - 구간은 금~월 (앞뒤 하루를 연차로 늘릴 여지), holiday_dates 는 그 주말 토·일.
+    - 금·토·일·월 중 공휴일이 하루라도 있으면 연휴 윈도우가 이미 다루므로 뺀다.
+    - id 는 'wk-<토요일 ISO>', kind 는 'weekend' (연휴 윈도우는 kind 없음 = 'holiday').
+    """
+    today = today or date.today()
+    off = set(_all_holidays())
+    sat = today + timedelta(days=(5 - today.weekday()) % 7)
+    limit = today + timedelta(weeks=weeks)
+    out = []
+    while sat <= limit:
+        sun = sat + timedelta(days=1)
+        fri, mon = sat - timedelta(days=1), sun + timedelta(days=1)
+        if not any(d in off for d in (fri, sat, sun, mon)):
+            out.append({
+                "id": f"wk-{sat.isoformat()}",
+                "label": "주말",
+                "kind": "weekend",
+                "start": fri,
+                "end": mon,
+                "holiday_dates": [sat, sun],
+            })
+        sat += timedelta(days=7)
+    return out
+
+
 def date_range_candidates(window, trip_length_days=3):
     """연휴 구간 안에서 가능한 (출발일, 귀국일) 조합 생성."""
     candidates = []

@@ -226,6 +226,8 @@ def upcoming_windows(matrix, today=None, limit=None):
     today = today or datetime.now(KST).date()
     out = []
     for w in matrix.get("windows") or []:
+        if w.get("kind") == "weekend":
+            continue  # 평범한 주말은 대시보드 '주말만' 옵션 전용 (블로그 소재는 연휴만)
         try:
             end = date.fromisoformat(w["end"])
         except (KeyError, ValueError):

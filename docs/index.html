@@ -606,7 +606,7 @@
          (state.gvWindows 공유). 특가 요약표를 접어도 필터가 사라지면 안 되므로
          필터 바로 아래, 두 보드 h2보다 위에 둔다. -->
     <div class="chip-bar">
-      <span class="chip-cap">연휴<span class="chip-cap-note">두 보드 공통</span></span>
+      <span class="chip-cap">연휴·주말<span class="chip-cap-note">두 보드 공통</span></span>
       <div class="chip-groups" id="gv-windows"></div>
     </div>
 
@@ -1416,6 +1416,9 @@
     const FAVS_KEY = 'fd_favs';
     const PENDING_KEY = 'fd_pending';
     const DAY_VALUE_KEY = 'fd_day_value'; // 휴일 하루 가치 (만원, 비용-편익 계산용)
+    // 여행 기준: 'holiday'(공휴일 낀 연휴, 기본) | 'weekend'(평범한 주말) | 'both' (2026-12-02 추가)
+    const TRIP_MODE_KEY = 'fd_trip_mode';
+    const TRIP_MODES = [['holiday', '공휴일'], ['weekend', '주말'], ['both', '주말+공휴일']];
     const DAY_VALUE_DEFAULT = 10;
     // 이 여행 하나에 쓸 연차 상한. 덤 휴일만 편익으로 보는 실질비용 공식은 연차 소모에
     // 페널티가 없어서, 상한이 없으면 '연차 9개 쓰는 14박'처럼 연차를 태우는 일정이
@@ -1433,6 +1436,12 @@
       matrix: null,        // 연휴 가성비 매트릭스 (docs/data/matrix.json)
       holidayWindows: [],  // 연휴 윈도우 목록 (holidays.json 신형식)
       gvWindows: new Set(), // 특가 보드에서 선택된 연휴 id들 (비어있으면 = 전체)
+      tripMode: (function () {
+        try {
+          const v = localStorage.getItem(TRIP_MODE_KEY);
+          return v === 'weekend' || v === 'both' ? v : 'holiday';
+        } catch (e) { return 'holiday'; }
+      })(),
       expandedDests: new Set(), // 여행지별 상세 현황에서 펼쳐 놓은 노선(origin-destination) 키들
       selCountries: new Set(), // 1차 필터: 선택된 국가들 (다중선택)
       selCities: new Set(),    // 2차 필터: 선택된 지역(도착 도시)들 (다중선택, 선택 국가에 종속)
@@ -1934,11 +1943,28 @@
     }
 
     // ===================== 연휴 가성비 보드 =====================
-    function gvWindows() {
+    function gvAllWindows() {
       if (state.matrix && Array.isArray(state.matrix.windows) && state.matrix.windows.length) {
         return state.matrix.windows;
       }
       return state.holidayWindows || [];
+    }
+    // 여행 기준(공휴일/주말/주말+공휴일)에 맞는 윈도우만. 평범한 주말은 kind === 'weekend'.
+    // 두 기준을 섞을 때는 날짜순으로 다시 줄 세운다.
+    function gvWindows() {
+      const mode = state.tripMode || 'holiday';
+      const ws = gvAllWindows().filter(w => {
+        const wk = w.kind === 'weekend';
+        return mode === 'both' ? true : (mode === 'weekend' ? wk : !wk);
+      });
+      if (mode === 'both') ws.sort((a, b) => String(a.start).localeCompare(String(b.start)));
+      return ws;
+    }
+    // 윈도우 id 의 날짜: 연휴는 'YYYY-MM-DD', 주말은 'wk-YYYY-MM-DD'(토요일).
+    function winIsoDate(id) { return String(id || '').replace(/^wk-/, ''); }
+    function winDateTxt(id) {
+      const m = /^\d{4}-(\d{2})-(\d{2})/.exec(winIsoDate(id)) || null;
+      return m ? `${parseInt(m[1], 10)}/${parseInt(m[2], 10)} ` : '';
     }
     // 보드에서 고려할 연휴 id 목록. 선택이 없으면(전체) 모든 연휴.
     function gvActiveWindowIds() {
@@ -1949,25 +1975,31 @@
     function gvWindowLabel(id) {
       const w = gvWindows().find(x => x.id === id);
       if (!w) return '';
-      const m = /^\d{4}-(\d{2})-(\d{2})/.exec(id) || null;
-      const dateTxt = m ? `${parseInt(m[1], 10)}/${parseInt(m[2], 10)} ` : '';
-      return dateTxt + (w.label || '');
+      return winDateTxt(id) + (w.label || '');
     }
     function renderGvWindows() {
       const el = document.getElementById('gv-windows');
       const ws = gvWindows();
-      if (!ws.length) { el.innerHTML = '<span class="cell-sub">연휴 정보가 없습니다</span>'; return; }
+      // 여행 기준 선택(공휴일/주말/주말+공휴일): 모바일에서도 접지 않고 항상 보인다.
+      const modeHtml = '<div class="chip-line"><span class="chip-sub">기준</span><div class="chip-row">' +
+        TRIP_MODES.map(([v, t]) =>
+          `<button class="chip${state.tripMode === v ? ' active' : ''}" data-tripmode="${v}">${t}</button>`).join('') +
+        '</div></div>';
+      if (!ws.length) {
+        const msg = state.tripMode === 'weekend' ? '주말 정보가 없습니다' : '연휴 정보가 없습니다';
+        el.innerHTML = modeHtml + `<span class="cell-sub">${msg}</span>`;
+        return;
+      }
       // 맨 앞 '전체'(선택 비었을 때 활성) + 연도별로 나눈 연휴(다중 선택 토글)
       const allActive = state.gvWindows.size === 0;
       const chipBtn = w => {
-        const m = /^\d{4}-(\d{2})-(\d{2})/.exec(w.id) || null;
-        const dateTxt = m ? `${parseInt(m[1], 10)}/${parseInt(m[2], 10)} ` : '';
+        const dateTxt = winDateTxt(w.id);
         const on = state.gvWindows.has(w.id);
         return `<button class="chip${on ? ' active' : ''}" data-gvwin="${esc(w.id)}">${esc(dateTxt + (w.label || ''))}</button>`;
       };
       const byYear = new Map();
       for (const w of ws) {
-        const ym = /^\d{4}/.exec(w.id || '');
+        const ym = /^\d{4}/.exec(winIsoDate(w.id));
         const y = ym ? ym[0] : '기타';
         if (!byYear.has(y)) byYear.set(y, []);
         byYear.get(y).push(w);
@@ -1988,9 +2020,10 @@
           `<button class="chip win-toggle${state.gvWindows.size ? ' has-sel' : ''}" data-wintoggle="1" aria-expanded="${open}">` +
           `<span class="region-caret">${open ? '▼' : '▶'}</span>${esc(summary)}</button>` +
           (open ? `<div class="win-panel">${html}</div>` : '');
+        el.innerHTML = modeHtml + el.innerHTML;
         return;
       }
-      el.innerHTML = html;
+      el.innerHTML = modeHtml + html;
     }
     // ===================== 휴일 하루 가치 (비용-편익) =====================
     // 셀의 pairs 는 (가격↑, 덤휴일↑) 파레토 프런티어: [0]=최저가 일정, 이후는 더 비싸지만
@@ -3321,6 +3354,18 @@
       document.addEventListener('click', e => {
         const copyBtn = e.target.closest('[data-copy]');
         if (copyBtn) { copyText(copyBtn.getAttribute('data-copy')); return; }
+        const modeBtn = e.target.closest('[data-tripmode]');
+        if (modeBtn) {
+          const v = modeBtn.getAttribute('data-tripmode');
+          if (v !== state.tripMode) {
+            state.tripMode = v;
+            state.gvWindows.clear(); // 기준이 바뀌면 고른 연휴/주말 칩은 의미가 없어진다
+            try { localStorage.setItem(TRIP_MODE_KEY, v); } catch (e) {}
+            renderGvBoard();
+            renderDestBoard();
+          }
+          return;
+        }
         const gvBtn = e.target.closest('[data-gvwin]');
         if (gvBtn) {
           const id = gvBtn.getAttribute('data-gvwin');
