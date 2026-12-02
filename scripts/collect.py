@@ -57,7 +57,7 @@ NONSTOP_QUERY = os.environ.get("NONSTOP_QUERY", "1") == "1"
 RETURN_SCAN = os.environ.get("RETURN_SCAN", "1") == "1"
 # 평시(비연휴) 기준가 후보는 하루 1회만 수집 (연휴 가성비 지표의 분모).
 BASELINE_REFRESH_HOURS = 20
-# '주말만' 옵션용 평범한 주말 일정 (2026-12-02 사용자 확정: 12주, 하루 1~2번 갱신).
+# '주말만' 옵션용 평범한 주말 일정 (12/3 사용자 확정: 8주, 하루 1~2번 갱신).
 # 노선마다 WEEKEND_REFRESH_HOURS 에 한 번만 주말 후보를 붙여 4시간 주기 연휴 수집을 덜 잡아먹게 한다.
 WEEKEND_REFRESH_HOURS = float(os.environ.get("WEEKEND_REFRESH_HOURS", "12"))
 WEEKEND_PAIRS_PER_WINDOW = int(os.environ.get("WEEKEND_PAIRS_PER_WINDOW", "2"))
@@ -404,8 +404,13 @@ def load_status_attempts():
         return {}
     out = {}
     for group_key, entry in routes.items():
-        if isinstance(entry, dict) and entry.get("last_attempt_at"):
-            out[group_key] = entry["last_attempt_at"]
+        if not isinstance(entry, dict) or not entry.get("last_attempt_at"):
+            continue
+        # 차단·시간 예산으로 '건너뛴' 노선은 실제 시도가 아니다. 이걸 시도로 치면
+        # 건너뛴 노선이 다음 런에서 맨 뒤로 밀려 계속 빠진다 (12/2 도쿄 주말 누락).
+        if str(entry.get("status", "")).startswith("skipped_"):
+            continue
+        out[group_key] = entry["last_attempt_at"]
     return out
 
 
@@ -609,8 +614,10 @@ def main():
     #  '시도' 시각도 반영해 계속 실패하는 노선이 앞자리를 영구 점유하지 않게 한다.)
     last_any, last_baseline, last_weekend, route_median = load_collection_meta()
     attempts = load_status_attempts()
+    # 주말 가격이 오래됐거나 아직 없는 노선도 앞으로 오도록 '마지막 수집'은
+    # 전체·주말 중 더 오래된 쪽을 쓴다. 계속 실패하는 노선은 시도 시각이 막아 준다.
     specs.sort(key=lambda s: max(
-        last_any.get((s[0], s[1]), ""),
+        min(last_any.get((s[0], s[1]), ""), last_weekend.get((s[0], s[1]), "")),
         attempts.get(f"{s[0]}-{s[1]}", ""),
     ))
     if SHARD_COUNT > 1:

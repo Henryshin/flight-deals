@@ -244,7 +244,7 @@ def get_holiday_windows(bridge_days=1, lookahead_days=550):
     return [w for w in windows if w["end"] >= today and w["start"] <= horizon]
 
 
-WEEKEND_WEEKS = 12  # '주말만' 옵션이 보는 기간 (2026-12-02 사용자 확정: 12주)
+WEEKEND_WEEKS = 8  # '주말만' 옵션이 보는 기간 (12/2 12주 → 12/3 구글 차단 완화 위해 8주로 축소, 사용자 확정)
 
 
 def get_weekend_windows(weeks=WEEKEND_WEEKS, today=None):

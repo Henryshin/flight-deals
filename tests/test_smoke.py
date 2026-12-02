@@ -1126,7 +1126,7 @@ def test_prune_prices_removes_implausible_rows():
 
 
 def test_weekend_windows_skip_holiday_weekends():
-    """평범한 주말만: 금~월 중 공휴일이 끼면 빼고(연휴 윈도우 몫), 12주 범위."""
+    """평범한 주말만: 금~월 중 공휴일이 끼면 빼고(연휴 윈도우 몫), WEEKEND_WEEKS 범위."""
     from datetime import date, timedelta
     import holidays as hol
     today = date(2026, 12, 2)
@@ -1192,3 +1192,18 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def test_status_attempts_ignore_skipped_routes(tmp_path, monkeypatch):
+    """차단·예산으로 건너뛴 노선은 '시도'로 치지 않아 다음 런에서 뒤로 밀리지 않는다."""
+    import json as _json
+    import scripts.collect as C
+    f = tmp_path / "collect_status.json"
+    f.write_text(_json.dumps({"routes": {
+        "ICN-NRT": {"status": "skipped_blocked", "last_attempt_at": "2026-12-02T15:00:00+00:00"},
+        "ICN-LOP": {"status": "no_results", "last_attempt_at": "2026-12-02T15:00:00+00:00"},
+    }}), encoding="utf-8")
+    monkeypatch.setattr(C, "STATUS_FILE", f)
+    got = C.load_status_attempts()
+    assert "ICN-NRT" not in got
+    assert got["ICN-LOP"] == "2026-12-02T15:00:00+00:00"
