@@ -1,653 +1,642 @@
 {
-  "updated_at": "2026-12-02T08:00:25+00:00",
+  "updated_at": "2026-12-02T17:13:28+00:00",
   "routes": {
     "ICN-LHR": {
       "status": "ok",
       "detail": "",
-      "attempts": 20,
-      "ok": 4,
-      "rows": 4,
+      "attempts": 25,
+      "ok": 2,
+      "rows": 2,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:47:04+00:00"
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
     },
     "ICN-FCO": {
       "status": "ok",
       "detail": "",
-      "attempts": 20,
-      "ok": 8,
-      "rows": 8,
+      "attempts": 38,
+      "ok": 27,
+      "rows": 27,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:40:45+00:00"
+      "last_attempt_at": "2026-12-02T15:29:35+00:00"
     },
     "ICN-BCN": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 13,
+      "attempts": 38,
+      "ok": 29,
+      "rows": 29,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:28:29+00:00"
+      "last_attempt_at": "2026-12-02T14:49:15+00:00"
     },
     "ICN-PRG": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 10,
-      "rows": 15,
+      "attempts": 38,
+      "ok": 27,
+      "rows": 42,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:51:59+00:00"
+      "last_attempt_at": "2026-12-02T15:34:08+00:00"
     },
     "ICN-VIE": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 12,
-      "rows": 16,
+      "attempts": 38,
+      "ok": 26,
+      "rows": 35,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:58:21+00:00"
+      "last_attempt_at": "2026-12-02T15:59:11+00:00"
     },
     "ICN-IST": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 12,
-      "rows": 18,
+      "attempts": 38,
+      "ok": 28,
+      "rows": 51,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:43:33+00:00"
+      "last_attempt_at": "2026-12-02T15:33:14+00:00"
     },
     "ICN-FRA": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 26,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:02:47+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
     },
     "ICN-ZRH": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 14,
-      "rows": 15,
+      "attempts": 38,
+      "ok": 28,
+      "rows": 34,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:01:22+00:00"
+      "last_attempt_at": "2026-12-02T16:12:39+00:00"
     },
     "ICN-NRT": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 8,
-      "rows": 11,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:28:19+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
     },
     "ICN-KIX": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 14,
-      "rows": 21,
+      "attempts": 38,
+      "ok": 10,
+      "rows": 10,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:49:15+00:00"
+      "last_attempt_at": "2026-12-02T13:51:07+00:00"
     },
     "ICN-DAD": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 32,
+      "attempts": 38,
+      "ok": 30,
+      "rows": 53,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:52:06+00:00"
+      "last_attempt_at": "2026-12-02T14:05:58+00:00"
     },
     "ICN-DPS": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 31,
+      "attempts": 36,
+      "ok": 31,
+      "rows": 54,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:52:26+00:00"
+      "last_attempt_at": "2026-12-02T14:10:41+00:00"
     },
     "ICN-ULN": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 24,
+      "attempts": 38,
+      "ok": 27,
+      "rows": 27,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:58:11+00:00"
+      "last_attempt_at": "2026-12-02T14:03:42+00:00"
     },
     "ICN-PVG": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 30,
+      "attempts": 38,
+      "ok": 24,
+      "rows": 24,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:53:34+00:00"
+      "last_attempt_at": "2026-12-02T13:57:34+00:00"
     },
     "ICN-TPE": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 14,
-      "rows": 20,
+      "attempts": 38,
+      "ok": 29,
+      "rows": 29,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:57:22+00:00"
+      "last_attempt_at": "2026-12-02T14:16:14+00:00"
     },
     "ICN-KHH": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 14,
-      "rows": 27,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 61,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:01:55+00:00"
+      "last_attempt_at": "2026-12-02T14:25:49+00:00"
     },
     "ICN-PQC": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 32,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 59,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:02:50+00:00"
+      "last_attempt_at": "2026-12-02T14:11:25+00:00"
     },
     "ICN-GUM": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 17,
+      "attempts": 38,
+      "ok": 30,
+      "rows": 30,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:56:25+00:00"
+      "last_attempt_at": "2026-12-02T14:10:05+00:00"
     },
     "ICN-SHI": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 2,
-      "rows": 2,
+      "attempts": 38,
+      "ok": 20,
+      "rows": 20,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:14:53+00:00"
+      "last_attempt_at": "2026-12-02T14:48:42+00:00"
     },
     "ICN-KBV": {
-      "status": "parse_zero",
-      "detail": "li 78개, 왕복 항목 파싱 0건 (사이트 구조 변경?)",
-      "attempts": 20,
-      "ok": 0,
-      "rows": 0,
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 30,
+      "rows": 30,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:48:43+00:00"
+      "last_attempt_at": "2026-12-02T14:01:43+00:00"
     },
     "ICN-ATH": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 13,
+      "attempts": 38,
+      "ok": 27,
+      "rows": 27,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:09:47+00:00"
+      "last_attempt_at": "2026-12-02T14:41:07+00:00"
     },
     "ICN-CDG": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 1,
-      "rows": 1,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 31,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:59:38+00:00"
+      "last_attempt_at": "2026-12-02T14:14:46+00:00"
     },
     "ICN-FUK": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 16,
+      "attempts": 38,
+      "ok": 29,
       "rows": 29,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:18:56+00:00"
+      "last_attempt_at": "2026-12-02T14:34:41+00:00"
     },
     "ICN-CTS": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 14,
-      "rows": 22,
+      "attempts": 38,
+      "ok": 26,
+      "rows": 26,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:14:42+00:00"
+      "last_attempt_at": "2026-12-02T14:28:08+00:00"
     },
     "ICN-OKA": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 32,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 31,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:07:11+00:00"
+      "last_attempt_at": "2026-12-02T14:30:40+00:00"
     },
     "ICN-NGO": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 14,
-      "rows": 20,
+      "attempts": 38,
+      "ok": 28,
+      "rows": 28,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:19:34+00:00"
+      "last_attempt_at": "2026-12-02T14:54:58+00:00"
     },
     "ICN-HKG": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
+      "attempts": 38,
+      "ok": 31,
       "rows": 31,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:18:40+00:00"
+      "last_attempt_at": "2026-12-02T14:44:26+00:00"
     },
     "ICN-MFM": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 26,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 57,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:04:27+00:00"
+      "last_attempt_at": "2026-12-02T14:24:07+00:00"
     },
     "ICN-PEK": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 19,
+      "attempts": 38,
+      "ok": 30,
+      "rows": 30,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:24:28+00:00"
+      "last_attempt_at": "2026-12-02T15:01:58+00:00"
     },
     "ICN-TAO": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 22,
+      "attempts": 38,
+      "ok": 28,
+      "rows": 28,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:28:49+00:00"
+      "last_attempt_at": "2026-12-02T15:08:49+00:00"
     },
     "ICN-BKK": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 9,
-      "rows": 12,
+      "attempts": 38,
+      "ok": 32,
+      "rows": 64,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:09:17+00:00"
+      "last_attempt_at": "2026-12-02T14:20:47+00:00"
     },
     "ICN-HKT": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 34,
+      "attempts": 36,
+      "ok": 31,
+      "rows": 61,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:32:58+00:00"
+      "last_attempt_at": "2026-12-02T15:16:35+00:00"
     },
     "ICN-CNX": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 24,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 55,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:30:12+00:00"
+      "last_attempt_at": "2026-12-02T15:07:33+00:00"
     },
     "ICN-SGN": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 27,
+      "attempts": 38,
+      "ok": 32,
+      "rows": 64,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:14:26+00:00"
+      "last_attempt_at": "2026-12-02T14:39:35+00:00"
     },
     "ICN-HAN": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 34,
+      "attempts": 38,
+      "ok": 31,
+      "rows": 61,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:36:38+00:00"
+      "last_attempt_at": "2026-12-02T15:23:46+00:00"
     },
     "ICN-CXR": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 31,
+      "attempts": 36,
+      "ok": 31,
+      "rows": 61,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:33:32+00:00"
+      "last_attempt_at": "2026-12-02T15:14:43+00:00"
     },
     "ICN-CEB": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 33,
+      "attempts": 36,
+      "ok": 31,
+      "rows": 60,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:22:46+00:00"
+      "last_attempt_at": "2026-12-02T14:43:16+00:00"
     },
     "ICN-MNL": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 34,
+      "attempts": 38,
+      "ok": 32,
+      "rows": 62,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:32:19+00:00"
+      "last_attempt_at": "2026-12-02T14:57:46+00:00"
     },
     "ICN-KUL": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 15,
-      "rows": 25,
+      "attempts": 38,
+      "ok": 32,
+      "rows": 64,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:37:27+00:00"
+      "last_attempt_at": "2026-12-02T15:21:32+00:00"
     },
     "ICN-BKI": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 30,
+      "attempts": 36,
+      "ok": 31,
+      "rows": 53,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T15:48:26+00:00"
+      "last_attempt_at": "2026-12-02T13:56:25+00:00"
     },
     "ICN-SIN": {
       "status": "ok",
       "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 17,
+      "attempts": 38,
+      "ok": 33,
+      "rows": 33,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:20:34+00:00"
+      "last_attempt_at": "2026-12-02T14:49:54+00:00"
     },
     "ICN-REP": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 28,
+      "rows": 28,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:23:38+00:00"
+    },
+    "ICN-SPN": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 13,
+      "rows": 13,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:49:46+00:00"
+    },
+    "ICN-ALA": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 36,
+      "ok": 30,
+      "rows": 56,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T14:58:41+00:00"
+    },
+    "ICN-LIS": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 36,
+      "ok": 12,
+      "rows": 12,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:03:11+00:00"
+    },
+    "ICN-LAX": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 28,
+      "rows": 28,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:41:12+00:00"
+    },
+    "ICN-JFK": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-SFO": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 26,
+      "rows": 26,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:36:13+00:00"
+    },
+    "ICN-SEA": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-HNL": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 36,
+      "ok": 29,
+      "rows": 29,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:47:43+00:00"
+    },
+    "ICN-YVR": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 33,
+      "rows": 33,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:08:28+00:00"
+    },
+    "ICN-SYD": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 31,
+      "rows": 31,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:54:35+00:00"
+    },
+    "ICN-IAO": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 25,
+      "rows": 25,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:14:04+00:00"
+    },
+    "ICN-BNE": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-AKL": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 33,
+      "rows": 61,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:41:39+00:00"
+    },
+    "ICN-YYZ": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 32,
+      "rows": 61,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:21:49+00:00"
+    },
+    "ICN-ORD": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 32,
+      "rows": 54,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:31:20+00:00"
+    },
+    "ICN-BUD": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 22,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T17:13:18+00:00"
+    },
+    "ICN-AMS": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 33,
+      "rows": 52,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:53:13+00:00"
+    },
+    "ICN-MAD": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 14,
+      "rows": 15,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T17:05:15+00:00"
+    },
+    "ICN-MXP": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T17:13:18+00:00"
+    },
+    "ICN-DYG": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 23,
+      "rows": 25,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:33:50+00:00"
+    },
+    "ICN-ISG": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-TAK": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 21,
+      "rows": 21,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:45:21+00:00"
+    },
+    "ICN-KMJ": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 38,
+      "ok": 25,
+      "rows": 25,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:39:18+00:00"
+    },
+    "ICN-UKB": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-TAG": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 36,
+      "ok": 31,
+      "rows": 58,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T16:21:50+00:00"
+    },
+    "ICN-KLO": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 36,
+      "ok": 22,
+      "rows": 22,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-02T15:58:44+00:00"
+    },
+    "ICN-LOP": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-LGK": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "ICN-KMI": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-02T15:38:12+00:00"
+    },
+    "GMP-HND": {
       "status": "ok",
       "detail": "",
       "attempts": 18,
       "ok": 11,
       "rows": 11,
       "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:44:46+00:00"
-    },
-    "ICN-SPN": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 6,
-      "rows": 6,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:53:16+00:00"
-    },
-    "ICN-ALA": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 28,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:25:51+00:00"
-    },
-    "ICN-LIS": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 20,
-      "ok": 7,
-      "rows": 7,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:35:00+00:00"
-    },
-    "ICN-LAX": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 17,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:56:13+00:00"
-    },
-    "ICN-JFK": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 10,
-      "rows": 10,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:58:48+00:00"
-    },
-    "ICN-SFO": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 17,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:45:12+00:00"
-    },
-    "ICN-SEA": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 15,
-      "rows": 15,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:05:36+00:00"
-    },
-    "ICN-HNL": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 16,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:00:36+00:00"
-    },
-    "ICN-YVR": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 16,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:37:53+00:00"
-    },
-    "ICN-SYD": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 20,
-      "ok": 19,
-      "rows": 19,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:03:33+00:00"
-    },
-    "ICN-IAO": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 13,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:13:10+00:00"
-    },
-    "ICN-BNE": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 8,
-      "rows": 8,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:15:57+00:00"
-    },
-    "ICN-AKL": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 15,
-      "rows": 22,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:15:36+00:00"
-    },
-    "ICN-YYZ": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 8,
-      "rows": 13,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:05:07+00:00"
-    },
-    "ICN-ORD": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 1,
-      "rows": 1,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:10:24+00:00"
-    },
-    "ICN-BUD": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 23,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:32:45+00:00"
-    },
-    "ICN-AMS": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 15,
-      "rows": 27,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:21:16+00:00"
-    },
-    "ICN-MAD": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 12,
-      "rows": 15,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:26:29+00:00"
-    },
-    "ICN-MXP": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 26,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:37:53+00:00"
-    },
-    "ICN-DYG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 8,
-      "rows": 8,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:25:26+00:00"
-    },
-    "ICN-ISG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 5,
-      "rows": 8,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:24:18+00:00"
-    },
-    "ICN-TAK": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 13,
-      "rows": 18,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:36:46+00:00"
-    },
-    "ICN-KMJ": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 20,
-      "ok": 15,
-      "rows": 30,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:30:25+00:00"
-    },
-    "ICN-UKB": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 10,
-      "rows": 13,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:45:39+00:00"
-    },
-    "ICN-TAG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 17,
-      "rows": 34,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:16:14+00:00"
-    },
-    "ICN-KLO": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 16,
-      "rows": 16,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:06:01+00:00"
-    },
-    "ICN-LOP": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 20,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T16:54:43+00:00"
-    },
-    "ICN-LGK": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 10,
-      "rows": 10,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:12:27+00:00"
-    },
-    "ICN-KMI": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 18,
-      "ok": 7,
-      "rows": 9,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-01T17:35:36+00:00"
-    },
-    "GMP-HND": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 36,
-      "ok": 1,
-      "rows": 1,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-02T08:00:15+00:00"
+      "last_attempt_at": "2026-12-02T16:47:33+00:00"
     }
   }
 }
