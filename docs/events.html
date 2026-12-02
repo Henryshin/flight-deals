@@ -727,7 +727,7 @@
           : (nx.status === 'confirmed' ? ' <span class="badge-confirmed" title="공식 발표로 일정 확정">확정</span>' : '');
         // 정확한 오픈 일시(권역별 순차 오픈)를 한 줄씩 분리 표시. 특가는 오픈 즉시 매진되므로 시각까지.
         let opensLines = '', nextOpenBadge = '';
-        if (cp && Array.isArray(cp.opens) && cp.opens.length) {
+        if (cp && nx.status !== 'past' && Array.isArray(cp.opens) && cp.opens.length) { // 지난 회차 오픈 일시는 숨김
           const parsed = cp.opens
             .filter(o => o && o.at)
             .map(o => ({ label: o.label || '', d: parseLocal(o.at), hasTime: /[T\s]\d{2}:\d{2}/.test(o.at) }))
