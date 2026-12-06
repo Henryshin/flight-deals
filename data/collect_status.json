@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-06T02:20:44+00:00",
+  "updated_at": "2026-12-06T13:57:15+00:00",
   "routes": {
     "ICN-LHR": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 9,
-      "rows": 9,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:40:02+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-FCO": {
       "status": "skipped_blocked",
@@ -16,7 +15,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-BCN": {
       "status": "skipped_blocked",
@@ -24,24 +23,24 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-PRG": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 7,
+      "rows": 12,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:37:42+00:00"
+    },
+    "ICN-VIE": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
-    },
-    "ICN-VIE": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 10,
-      "rows": 11,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:48:49+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-IST": {
       "status": "skipped_blocked",
@@ -49,7 +48,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-FRA": {
       "status": "skipped_blocked",
@@ -57,16 +56,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-ZRH": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 5,
-      "rows": 6,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:59:39+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-NRT": {
       "status": "skipped_blocked",
@@ -74,16 +72,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-KIX": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 8,
-      "rows": 8,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:55:06+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-DAD": {
       "status": "skipped_blocked",
@@ -91,24 +88,24 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-DPS": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 19,
-      "rows": 26,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:15:03+00:00"
-    },
-    "ICN-ULN": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
+    },
+    "ICN-ULN": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 5,
+      "rows": 5,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:42:17+00:00"
     },
     "ICN-PVG": {
       "status": "skipped_blocked",
@@ -116,7 +113,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-TPE": {
       "status": "skipped_blocked",
@@ -124,7 +121,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-KHH": {
       "status": "skipped_blocked",
@@ -132,16 +129,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-PQC": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 13,
-      "ok": 3,
-      "rows": 3,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-GUM": {
       "status": "skipped_blocked",
@@ -149,7 +145,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-SHI": {
       "status": "skipped_blocked",
@@ -157,15 +153,16 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-KBV": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 16,
+      "rows": 16,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:30:14+00:00"
     },
     "ICN-ATH": {
       "status": "skipped_blocked",
@@ -173,7 +170,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-CDG": {
       "status": "skipped_blocked",
@@ -181,25 +178,23 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-FUK": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 6,
-      "rows": 6,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:12:22+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-CTS": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 12,
-      "rows": 12,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:40:40+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-OKA": {
       "status": "skipped_blocked",
@@ -207,7 +202,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-NGO": {
       "status": "skipped_blocked",
@@ -215,16 +210,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-HKG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 7,
-      "rows": 7,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:02:46+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-MFM": {
       "status": "skipped_blocked",
@@ -232,24 +226,24 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-PEK": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 12,
-      "rows": 12,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:54:17+00:00"
-    },
-    "ICN-TAO": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
+    },
+    "ICN-TAO": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 7,
+      "rows": 7,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-BKK": {
       "status": "skipped_blocked",
@@ -257,7 +251,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-HKT": {
       "status": "skipped_blocked",
@@ -265,7 +259,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-CNX": {
       "status": "skipped_blocked",
@@ -273,7 +267,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-SGN": {
       "status": "skipped_blocked",
@@ -281,25 +275,23 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-HAN": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 13,
-      "rows": 20,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:02:17+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-CXR": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 15,
-      "rows": 23,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:07:09+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-CEB": {
       "status": "skipped_blocked",
@@ -307,7 +299,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-MNL": {
       "status": "skipped_blocked",
@@ -315,33 +307,32 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-KUL": {
-      "status": "blocked",
-      "detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
-      "attempts": 2,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
-    },
-    "ICN-BKI": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
+    },
+    "ICN-BKI": {
+      "status": "google_error",
+      "detail": "구글 일시 오류 화면 ('오류가 발생했습니다') — 새로고침 후에도 지속",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:50:45+00:00"
     },
     "ICN-SIN": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 22,
-      "rows": 22,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:40:13+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-REP": {
       "status": "skipped_blocked",
@@ -349,16 +340,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-SPN": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 14,
-      "rows": 15,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:50:44+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-ALA": {
       "status": "skipped_blocked",
@@ -366,24 +356,24 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-LIS": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 6,
+      "rows": 6,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:16:48+00:00"
+    },
+    "ICN-LAX": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
-    },
-    "ICN-LAX": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 2,
-      "rows": 2,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:58:29+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-JFK": {
       "status": "skipped_blocked",
@@ -391,16 +381,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-SFO": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 21,
-      "rows": 21,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:50:18+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-SEA": {
       "status": "skipped_blocked",
@@ -408,7 +397,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-HNL": {
       "status": "skipped_blocked",
@@ -416,7 +405,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-YVR": {
       "status": "skipped_blocked",
@@ -424,7 +413,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-SYD": {
       "status": "skipped_blocked",
@@ -432,7 +421,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-IAO": {
       "status": "skipped_blocked",
@@ -440,16 +429,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-BNE": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 3,
-      "rows": 3,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:07:03+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-AKL": {
       "status": "skipped_blocked",
@@ -457,15 +445,16 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-YYZ": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 19,
+      "rows": 27,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:19:02+00:00"
     },
     "ICN-ORD": {
       "status": "skipped_blocked",
@@ -473,7 +462,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-BUD": {
       "status": "skipped_blocked",
@@ -481,7 +470,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-AMS": {
       "status": "skipped_blocked",
@@ -489,7 +478,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-MAD": {
       "status": "skipped_blocked",
@@ -497,15 +486,16 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-MXP": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
+      "status": "google_error",
+      "detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
+      "attempts": 16,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-DYG": {
       "status": "skipped_blocked",
@@ -513,16 +503,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-ISG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 9,
-      "rows": 9,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T01:45:44+00:00"
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     },
     "ICN-TAK": {
       "status": "skipped_blocked",
@@ -530,16 +519,15 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-KMJ": {
-      "status": "blocked",
-      "detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
-      "attempts": 8,
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-UKB": {
       "status": "skipped_blocked",
@@ -547,7 +535,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-TAG": {
       "status": "skipped_blocked",
@@ -555,7 +543,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:04:24+00:00"
+      "last_attempt_at": "2026-12-06T13:23:01+00:00"
     },
     "ICN-KLO": {
       "status": "skipped_blocked",
@@ -563,15 +551,16 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-LOP": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
+      "status": "blocked",
+      "detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
+      "attempts": 5,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "implausible": 0,
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-LGK": {
       "status": "skipped_blocked",
@@ -579,7 +568,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:13:44+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "ICN-KMI": {
       "status": "skipped_blocked",
@@ -587,7 +576,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:14:34+00:00"
     },
     "GMP-HND": {
       "status": "skipped_blocked",
@@ -595,7 +584,7 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-06T02:20:25+00:00"
+      "last_attempt_at": "2026-12-06T13:57:04+00:00"
     }
   }
 }
