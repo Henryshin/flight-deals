@@ -9,7 +9,7 @@
     "destination_city": "Tokyo",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 996,
+    "sample_count": 982,
     "no_direct": false,
     "last_collected_at": "2026-12-23T19:48:54+00:00",
     "latest_price": 330406,
@@ -21,10 +21,10 @@
     "airline": "",
     "prev_price": 296961,
     "min_price_30d": 295983,
-    "avg_price_30d": 390363,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T19:57:26+00:00"
+    "avg_price_30d": 390436,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "시간 예산 초과로 노선 일부만 수집",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "origin": "GMP",
@@ -49,9 +49,9 @@
     "prev_price": 531500,
     "min_price_30d": 531500,
     "avg_price_30d": 623019,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:39:55+00:00"
   },
   {
     "origin": "ICN",
@@ -63,7 +63,7 @@
     "destination_city": "Osaka",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 972,
+    "sample_count": 958,
     "no_direct": false,
     "last_collected_at": "2026-12-23T11:58:33+00:00",
     "latest_price": 259987,
@@ -75,10 +75,10 @@
     "airline": "피치항공",
     "prev_price": 237174,
     "min_price_30d": 215719,
-    "avg_price_30d": 403695,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T22:15:20+00:00"
+    "avg_price_30d": 405327,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "origin": "ICN",
@@ -90,7 +90,7 @@
     "destination_city": "Da Nang International Airport",
     "min_nights": 3,
     "max_stops": 1,
-    "sample_count": 2106,
+    "sample_count": 2078,
     "no_direct": false,
     "last_collected_at": "2026-12-23T11:58:48+00:00",
     "latest_price": 1007242,
@@ -102,10 +102,10 @@
     "airline": "Sun PhuQuoc Airways",
     "prev_price": 333000,
     "min_price_30d": 278363,
-    "avg_price_30d": 554341,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 555519,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:18:35+00:00"
   },
   {
     "origin": "ICN",
@@ -117,7 +117,7 @@
     "destination_city": "Bali",
     "min_nights": 5,
     "max_stops": 1,
-    "sample_count": 2077,
+    "sample_count": 2049,
     "no_direct": false,
     "last_collected_at": "2026-12-23T19:50:52+00:00",
     "latest_price": 561492,
@@ -129,10 +129,10 @@
     "airline": "필리핀항공",
     "prev_price": 435688,
     "min_price_30d": 395588,
-    "avg_price_30d": 884655,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T20:07:07+00:00"
+    "avg_price_30d": 884957,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -145,7 +145,7 @@
     "min_nights": 5,
     "max_stops": 0,
     "id": "ICN-DPS-d",
-    "sample_count": 1042,
+    "sample_count": 1028,
     "no_direct": false,
     "last_collected_at": "2026-12-23T19:50:52+00:00",
     "latest_price": 829800,
@@ -157,10 +157,10 @@
     "airline": "제주항공",
     "prev_price": 997200,
     "min_price_30d": 703500,
-    "avg_price_30d": 1132351,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T20:07:07+00:00"
+    "avg_price_30d": 1134163,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -172,7 +172,7 @@
     "destination_city": "Ulaanbaatar",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 984,
+    "sample_count": 970,
     "no_direct": false,
     "last_collected_at": "2026-12-21T07:53:39+00:00",
     "latest_price": 610500,
@@ -184,10 +184,10 @@
     "airline": "몽골항공",
     "prev_price": 521820,
     "min_price_30d": 477700,
-    "avg_price_30d": 639554,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 638994,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T00:57:52+00:00"
   },
   {
     "origin": "ICN",
@@ -199,7 +199,7 @@
     "destination_city": "Shanghai",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 963,
+    "sample_count": 949,
     "no_direct": false,
     "last_collected_at": "2026-12-23T00:48:32+00:00",
     "latest_price": 357800,
@@ -211,10 +211,10 @@
     "airline": "중국남방항공",
     "prev_price": 324472,
     "min_price_30d": 311277,
-    "avg_price_30d": 492082,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 490310,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:11:58+00:00"
   },
   {
     "origin": "ICN",
@@ -226,7 +226,7 @@
     "destination_city": "Taipei",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 1001,
+    "sample_count": 987,
     "no_direct": false,
     "last_collected_at": "2026-12-22T13:34:06+00:00",
     "latest_price": 249858,
@@ -238,10 +238,10 @@
     "airline": "타이거항공 타이완",
     "prev_price": 292109,
     "min_price_30d": 230733,
-    "avg_price_30d": 353064,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T20:18:06+00:00"
+    "avg_price_30d": 353467,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -253,7 +253,7 @@
     "destination_city": "Kaohsiung",
     "min_nights": 3,
     "max_stops": 1,
-    "sample_count": 1969,
+    "sample_count": 1941,
     "no_direct": false,
     "last_collected_at": "2026-12-23T12:00:20+00:00",
     "latest_price": 498100,
@@ -265,10 +265,10 @@
     "airline": "중화항공",
     "prev_price": 457280,
     "min_price_30d": 280233,
-    "avg_price_30d": 491229,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T22:12:27+00:00"
+    "avg_price_30d": 491416,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "ICN-PQC",
@@ -281,7 +281,7 @@
     "destination_city": "Phu Quoc",
     "min_nights": 3,
     "max_stops": 1,
-    "sample_count": 1889,
+    "sample_count": 1863,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:56:42+00:00",
     "latest_price": 434039,
@@ -293,10 +293,10 @@
     "airline": "Sun PhuQuoc Airways",
     "prev_price": 420400,
     "min_price_30d": 311506,
-    "avg_price_30d": 607752,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 607809,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:29:37+00:00"
   },
   {
     "id": "ICN-GUM",
@@ -309,7 +309,7 @@
     "flag": "🇬🇺",
     "origin_city": "Seoul",
     "destination_city": "Guam",
-    "sample_count": 1046,
+    "sample_count": 1032,
     "no_direct": false,
     "last_collected_at": "2026-12-22T21:28:19+00:00",
     "latest_price": 507600,
@@ -321,10 +321,10 @@
     "airline": "대한항공",
     "prev_price": 527600,
     "min_price_30d": 466900,
-    "avg_price_30d": 789147,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 788485,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-24T02:29:31+00:00"
   },
   {
     "id": "ICN-SHI",
@@ -337,7 +337,7 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Shimojishima",
-    "sample_count": 287,
+    "sample_count": 278,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:32:09+00:00",
     "latest_price": 681300,
@@ -349,10 +349,10 @@
     "airline": "진에어",
     "prev_price": 542800,
     "min_price_30d": 394500,
-    "avg_price_30d": 747089,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 746298,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:32:38+00:00"
   },
   {
     "id": "ICN-KBV",
@@ -378,9 +378,9 @@
     "prev_price": 620140,
     "min_price_30d": 591464,
     "avg_price_30d": 925300,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T19:36:47+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-24T03:58:32+00:00"
   },
   {
     "id": "ICN-ATH",
@@ -393,7 +393,7 @@
     "flag": "🇬🇷",
     "origin_city": "Seoul",
     "destination_city": "Athens, Greece",
-    "sample_count": 841,
+    "sample_count": 827,
     "no_direct": false,
     "last_collected_at": "2026-12-22T19:23:22+00:00",
     "latest_price": 880400,
@@ -405,10 +405,10 @@
     "airline": "",
     "prev_price": 859295,
     "min_price_30d": 802600,
-    "avg_price_30d": 1154696,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 1155419,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:10:28+00:00"
   },
   {
     "id": "ICN-CDG",
@@ -421,7 +421,7 @@
     "flag": "🇫🇷",
     "origin_city": "Seoul",
     "destination_city": "Paris",
-    "sample_count": 736,
+    "sample_count": 722,
     "no_direct": false,
     "last_collected_at": "2026-12-22T19:12:38+00:00",
     "latest_price": 2823700,
@@ -433,10 +433,10 @@
     "airline": "Trinity Airways",
     "prev_price": 1540400,
     "min_price_30d": 917100,
-    "avg_price_30d": 1711262,
-    "collect_status": "blocked",
-    "collect_status_detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 1719242,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:30:19+00:00"
   },
   {
     "origin": "ICN",
@@ -448,7 +448,7 @@
     "destination_city": "Fukuoka",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 735,
+    "sample_count": 721,
     "no_direct": false,
     "last_collected_at": "2026-12-23T19:44:24+00:00",
     "latest_price": 423300,
@@ -460,10 +460,10 @@
     "airline": "Trinity Airways",
     "prev_price": 376700,
     "min_price_30d": 317600,
-    "avg_price_30d": 472979,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T19:47:12+00:00"
+    "avg_price_30d": 474560,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -475,7 +475,7 @@
     "destination_city": "Sapporo",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 672,
+    "sample_count": 658,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:24:15+00:00",
     "latest_price": 818000,
@@ -487,10 +487,10 @@
     "airline": "대한항공",
     "prev_price": 455800,
     "min_price_30d": 455800,
-    "avg_price_30d": 742207,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 742784,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:28:55+00:00"
   },
   {
     "origin": "ICN",
@@ -502,7 +502,7 @@
     "destination_city": "Okinawa",
     "min_nights": 4,
     "max_stops": 0,
-    "sample_count": 891,
+    "sample_count": 878,
     "no_direct": false,
     "last_collected_at": "2026-12-23T01:10:49+00:00",
     "latest_price": 374200,
@@ -514,10 +514,10 @@
     "airline": "진에어",
     "prev_price": 699200,
     "min_price_30d": 374200,
-    "avg_price_30d": 646119,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 646486,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T00:48:45+00:00"
   },
   {
     "origin": "ICN",
@@ -529,7 +529,7 @@
     "destination_city": "Nagoya",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 789,
+    "sample_count": 775,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:12:54+00:00",
     "latest_price": 302265,
@@ -541,10 +541,10 @@
     "airline": "피치항공",
     "prev_price": 345649,
     "min_price_30d": 257032,
-    "avg_price_30d": 460190,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T22:43:51+00:00"
+    "avg_price_30d": 457312,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "origin": "ICN",
@@ -556,7 +556,7 @@
     "destination_city": "Hong Kong",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 807,
+    "sample_count": 793,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:32:10+00:00",
     "latest_price": 585300,
@@ -568,10 +568,10 @@
     "airline": "홍콩 익스프레스항공",
     "prev_price": 356209,
     "min_price_30d": 300509,
-    "avg_price_30d": 418949,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 420988,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:22:15+00:00"
   },
   {
     "origin": "ICN",
@@ -583,7 +583,7 @@
     "destination_city": "Macau",
     "min_nights": 3,
     "max_stops": 1,
-    "sample_count": 1694,
+    "sample_count": 1666,
     "no_direct": false,
     "last_collected_at": "2026-12-21T06:50:05+00:00",
     "latest_price": 626000,
@@ -595,10 +595,10 @@
     "airline": "중국남방항공",
     "prev_price": 912500,
     "min_price_30d": 388877,
-    "avg_price_30d": 648192,
+    "avg_price_30d": 649916,
     "collect_status": "parse_zero",
     "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T19:26:26+00:00"
+    "last_attempt_at": "2026-12-24T03:50:59+00:00"
   },
   {
     "origin": "ICN",
@@ -610,7 +610,7 @@
     "destination_city": "Beijing",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 777,
+    "sample_count": 763,
     "no_direct": false,
     "last_collected_at": "2026-12-22T04:23:01+00:00",
     "latest_price": 373000,
@@ -622,10 +622,10 @@
     "airline": "중국남방항공",
     "prev_price": 392400,
     "min_price_30d": 304000,
-    "avg_price_30d": 385143,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 385873,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:39:58+00:00"
   },
   {
     "origin": "ICN",
@@ -637,7 +637,7 @@
     "destination_city": "Qingdao",
     "min_nights": 3,
     "max_stops": 0,
-    "sample_count": 792,
+    "sample_count": 778,
     "no_direct": false,
     "last_collected_at": "2026-12-23T18:59:01+00:00",
     "latest_price": 315100,
@@ -648,11 +648,11 @@
     "stops": "0",
     "airline": "",
     "prev_price": 488300,
-    "min_price_30d": 255700,
-    "avg_price_30d": 380437,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T19:05:22+00:00"
+    "min_price_30d": 258000,
+    "avg_price_30d": 382769,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-24T03:44:53+00:00"
   },
   {
     "origin": "ICN",
@@ -664,7 +664,7 @@
     "destination_city": "Bangkok",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 1421,
+    "sample_count": 1395,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:09:14+00:00",
     "latest_price": 492410,
@@ -676,10 +676,10 @@
     "airline": "",
     "prev_price": 548785,
     "min_price_30d": 422533,
-    "avg_price_30d": 635697,
+    "avg_price_30d": 636396,
     "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T19:47:18+00:00"
+    "collect_status_detail": "시간 예산 초과로 노선 일부만 수집",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "origin": "ICN",
@@ -691,7 +691,7 @@
     "destination_city": "Phuket",
     "min_nights": 5,
     "max_stops": 1,
-    "sample_count": 1644,
+    "sample_count": 1616,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:10:30+00:00",
     "latest_price": 454232,
@@ -703,10 +703,10 @@
     "airline": "에어아시아",
     "prev_price": 582000,
     "min_price_30d": 412800,
-    "avg_price_30d": 778569,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 775064,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:32:03+00:00"
   },
   {
     "origin": "ICN",
@@ -718,7 +718,7 @@
     "destination_city": "Chiang Mai",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 1183,
+    "sample_count": 1161,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:59:48+00:00",
     "latest_price": 726467,
@@ -730,10 +730,10 @@
     "airline": "Trinity Airways",
     "prev_price": 828906,
     "min_price_30d": 437908,
-    "avg_price_30d": 705511,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 707776,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:20:20+00:00"
   },
   {
     "origin": "ICN",
@@ -745,7 +745,7 @@
     "destination_city": "Ho Chi Minh City",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 1535,
+    "sample_count": 1509,
     "no_direct": false,
     "last_collected_at": "2026-12-22T20:59:34+00:00",
     "latest_price": 395200,
@@ -757,10 +757,10 @@
     "airline": "",
     "prev_price": 414265,
     "min_price_30d": 283541,
-    "avg_price_30d": 507209,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "avg_price_30d": 508858,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:51:09+00:00"
   },
   {
     "origin": "ICN",
@@ -772,7 +772,7 @@
     "destination_city": "Hanoi",
     "min_nights": 3,
     "max_stops": 1,
-    "sample_count": 1463,
+    "sample_count": 1436,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:05:41+00:00",
     "latest_price": 449600,
@@ -784,10 +784,10 @@
     "airline": "중국남방항공",
     "prev_price": 407200,
     "min_price_30d": 271570,
-    "avg_price_30d": 494331,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T21:08:49+00:00"
+    "avg_price_30d": 494357,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -799,7 +799,7 @@
     "destination_city": "Nha Trang",
     "min_nights": 5,
     "max_stops": 1,
-    "sample_count": 1434,
+    "sample_count": 1408,
     "no_direct": false,
     "last_collected_at": "2026-12-21T02:32:08+00:00",
     "latest_price": 411726,
@@ -811,10 +811,10 @@
     "airline": "Sun PhuQuoc Airways",
     "prev_price": 674300,
     "min_price_30d": 283541,
-    "avg_price_30d": 644952,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 647140,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:01:29+00:00"
   },
   {
     "origin": "ICN",
@@ -826,22 +826,22 @@
     "destination_city": "Cebu",
     "min_nights": 5,
     "max_stops": 1,
-    "sample_count": 1563,
+    "sample_count": 1537,
     "no_direct": false,
-    "last_collected_at": "2026-12-22T20:28:07+00:00",
-    "latest_price": 401804,
-    "latest_depart_date": "2027-05-03",
-    "latest_return_date": "2027-05-10",
-    "dep_time": "21:35",
-    "arr_time": "01:20+1",
-    "stops": "0",
+    "last_collected_at": "2026-12-24T02:01:03+00:00",
+    "latest_price": 477000,
+    "latest_depart_date": "2027-02-20",
+    "latest_return_date": "2027-03-01",
+    "dep_time": "06:40",
+    "arr_time": "17:30",
+    "stops": "1",
     "airline": "세부퍼시픽",
-    "prev_price": 350296,
+    "prev_price": 401804,
     "min_price_30d": 306443,
-    "avg_price_30d": 560185,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 557488,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T02:19:07+00:00"
   },
   {
     "origin": "ICN",
@@ -853,7 +853,7 @@
     "destination_city": "Manila",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 1531,
+    "sample_count": 1505,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:43:31+00:00",
     "latest_price": 318000,
@@ -864,11 +864,11 @@
     "stops": "0",
     "airline": "세부퍼시픽",
     "prev_price": 650100,
-    "min_price_30d": 254100,
-    "avg_price_30d": 486813,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T21:28:21+00:00"
+    "min_price_30d": 311500,
+    "avg_price_30d": 488536,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "origin": "ICN",
@@ -880,7 +880,7 @@
     "destination_city": "Kuala Lumpur",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 1319,
+    "sample_count": 1293,
     "no_direct": false,
     "last_collected_at": "2026-12-22T21:28:28+00:00",
     "latest_price": 420800,
@@ -892,10 +892,10 @@
     "airline": "",
     "prev_price": 466764,
     "min_price_30d": 384100,
-    "avg_price_30d": 606297,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "avg_price_30d": 607184,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:44:26+00:00"
   },
   {
     "origin": "ICN",
@@ -907,22 +907,22 @@
     "destination_city": "Kota Kinabalu",
     "min_nights": 5,
     "max_stops": 1,
-    "sample_count": 1771,
+    "sample_count": 1747,
     "no_direct": false,
-    "last_collected_at": "2026-12-20T20:59:33+00:00",
-    "latest_price": 688765,
-    "latest_depart_date": "2026-12-22",
-    "latest_return_date": "2026-12-29",
-    "dep_time": "21:50",
-    "arr_time": "00:35",
+    "last_collected_at": "2026-12-24T00:40:34+00:00",
+    "latest_price": 411400,
+    "latest_depart_date": "2027-02-20",
+    "latest_return_date": "2027-03-01",
+    "dep_time": "06:45",
+    "arr_time": "00:35+1",
     "stops": "1",
     "airline": "홍콩 익스프레스항공",
-    "prev_price": 411400,
+    "prev_price": 688765,
     "min_price_30d": 351144,
-    "avg_price_30d": 708048,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "avg_price_30d": 721380,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T00:47:32+00:00"
   },
   {
     "origin": "ICN",
@@ -934,7 +934,7 @@
     "destination_city": "Singapore",
     "min_nights": 2,
     "max_stops": 0,
-    "sample_count": 810,
+    "sample_count": 796,
     "no_direct": false,
     "last_collected_at": "2026-12-23T00:32:44+00:00",
     "latest_price": 515829,
@@ -946,10 +946,10 @@
     "airline": "스쿠트항공",
     "prev_price": 560847,
     "min_price_30d": 392889,
-    "avg_price_30d": 729005,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "avg_price_30d": 718880,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:54:53+00:00"
   },
   {
     "origin": "ICN",
@@ -961,7 +961,7 @@
     "destination_city": "Siem Reap",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 669,
+    "sample_count": 656,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:16:35+00:00",
     "latest_price": 802500,
@@ -973,10 +973,10 @@
     "airline": "",
     "prev_price": 550504,
     "min_price_30d": 365694,
-    "avg_price_30d": 698886,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T22:36:12+00:00"
+    "avg_price_30d": 696960,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "origin": "ICN",
@@ -988,7 +988,7 @@
     "destination_city": "Saipan",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 406,
+    "sample_count": 395,
     "no_direct": false,
     "last_collected_at": "2026-12-22T20:46:54+00:00",
     "latest_price": 537400,
@@ -1000,10 +1000,10 @@
     "airline": "제주항공",
     "prev_price": 587400,
     "min_price_30d": 537400,
-    "avg_price_30d": 1325961,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 1359941,
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:23:43+00:00"
   },
   {
     "origin": "ICN",
@@ -1015,7 +1015,7 @@
     "destination_city": "Almaty",
     "min_nights": 5,
     "max_stops": 1,
-    "sample_count": 1533,
+    "sample_count": 1505,
     "no_direct": false,
     "last_collected_at": "2026-12-23T21:52:26+00:00",
     "latest_price": 860300,
@@ -1027,10 +1027,10 @@
     "airline": "중국남방항공",
     "prev_price": 860300,
     "min_price_30d": 658994,
-    "avg_price_30d": 1023435,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T21:58:27+00:00"
+    "avg_price_30d": 1022216,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "origin": "ICN",
@@ -1042,7 +1042,7 @@
     "destination_city": "London, United Kingdom",
     "min_nights": 6,
     "max_stops": 0,
-    "sample_count": 698,
+    "sample_count": 684,
     "no_direct": false,
     "last_collected_at": "2026-12-23T22:44:25+00:00",
     "latest_price": 1557600,
@@ -1054,10 +1054,10 @@
     "airline": "대한항공",
     "prev_price": 2078700,
     "min_price_30d": 1488800,
-    "avg_price_30d": 1782065,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "avg_price_30d": 1797362,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -1069,7 +1069,7 @@
     "destination_city": "Rome, Italy",
     "min_nights": 6,
     "max_stops": 0,
-    "sample_count": 633,
+    "sample_count": 625,
     "no_direct": false,
     "last_collected_at": "2026-12-23T01:19:10+00:00",
     "latest_price": 1577100,
@@ -1081,10 +1081,10 @@
     "airline": "Trinity Airways",
     "prev_price": 1453800,
     "min_price_30d": 1229100,
-    "avg_price_30d": 1892957,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-    "last_attempt_at": "2026-12-23T20:49:19+00:00"
+    "avg_price_30d": 1918512,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "origin": "ICN",
@@ -1096,7 +1096,7 @@
     "destination_city": "Barcelona, Spain",
     "min_nights": 6,
     "max_stops": 0,
-    "sample_count": 778,
+    "sample_count": 764,
     "no_direct": false,
     "last_collected_at": "2026-12-23T20:40:13+00:00",
     "latest_price": 2652800,
@@ -1108,10 +1108,10 @@
     "airline": "대한항공",
     "prev_price": 1328000,
     "min_price_30d": 1255500,
-    "avg_price_30d": 2121246,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T20:48:56+00:00"
+    "avg_price_30d": 2112059,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -1123,7 +1123,7 @@
     "destination_city": "Prague, Czechia",
     "min_nights": 6,
     "max_stops": 1,
-    "sample_count": 1354,
+    "sample_count": 1328,
     "no_direct": false,
     "last_collected_at": "2026-12-21T20:12:50+00:00",
     "latest_price": 1022200,
@@ -1134,11 +1134,11 @@
     "stops": "1",
     "airline": "",
     "prev_price": 1390100,
-    "min_price_30d": 757000,
-    "avg_price_30d": 1522494,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-    "last_attempt_at": "2026-12-23T22:33:24+00:00"
+    "min_price_30d": 772900,
+    "avg_price_30d": 1522744,
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -1150,7 +1150,7 @@
     "destination_city": "Vienna, Austria",
     "min_nights": 6,
     "max_stops": 1,
-    "sample_count": 742,
+    "sample_count": 726,
     "no_direct": false,
     "last_collected_at": "2026-12-23T22:05:35+00:00",
     "latest_price": 1457200,
@@ -1163,9 +1163,9 @@
     "prev_price": 915800,
     "min_price_30d": 831000,
     "avg_price_30d": 1397503,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T22:08:26+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "origin": "ICN",
@@ -1177,22 +1177,22 @@
     "destination_city": "Istanbul, Turkey",
     "min_nights": 6,
     "max_stops": 1,
-    "sample_count": 992,
+    "sample_count": 973,
     "no_direct": false,
-    "last_collected_at": "2026-12-23T01:31:25+00:00",
-    "latest_price": 864600,
-    "latest_depart_date": "2027-02-21",
-    "latest_return_date": "2027-03-07",
-    "dep_time": "18:00",
-    "arr_time": "12:50+1",
+    "last_collected_at": "2026-12-24T02:56:35+00:00",
+    "latest_price": 846600,
+    "latest_depart_date": "2027-02-23",
+    "latest_return_date": "2027-03-02",
+    "dep_time": "01:15",
+    "arr_time": "12:50",
     "stops": "1",
     "airline": "에티하드항공",
-    "prev_price": 1319000,
+    "prev_price": 864600,
     "min_price_30d": 765900,
-    "avg_price_30d": 1201674,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "avg_price_30d": 1197236,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T03:14:28+00:00"
   },
   {
     "origin": "ICN",
@@ -1204,7 +1204,7 @@
     "destination_city": "Frankfurt, Germany",
     "min_nights": 6,
     "max_stops": 1,
-    "sample_count": 1138,
+    "sample_count": 1110,
     "no_direct": false,
     "last_collected_at": "2026-12-23T20:57:40+00:00",
     "latest_price": 861600,
@@ -1217,9 +1217,9 @@
     "prev_price": 1018900,
     "min_price_30d": 702100,
     "avg_price_30d": 1424012,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T21:08:02+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "origin": "ICN",
@@ -1231,7 +1231,7 @@
     "destination_city": "Zurich, Switzerland",
     "min_nights": 6,
     "max_stops": 1,
-    "sample_count": 650,
+    "sample_count": 632,
     "no_direct": false,
     "last_collected_at": "2026-12-22T20:08:17+00:00",
     "latest_price": 885800,
@@ -1244,9 +1244,9 @@
     "prev_price": 1793800,
     "min_price_30d": 861000,
     "avg_price_30d": 1475083,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T02:30:31+00:00"
   },
   {
     "id": "ICN-LIS",
@@ -1259,9 +1259,9 @@
     "flag": "🇵🇹",
     "origin_city": "Seoul",
     "destination_city": "Lisbon",
-    "sample_count": 231,
+    "sample_count": 228,
     "no_direct": false,
-    "last_collected_at": "2026-12-20T19:59:56+00:00",
+    "last_collected_at": "2026-12-24T00:38:51+00:00",
     "latest_price": 1754100,
     "latest_depart_date": "2027-07-14",
     "latest_return_date": "2027-07-21",
@@ -1272,9 +1272,9 @@
     "prev_price": 1878600,
     "min_price_30d": 1503300,
     "avg_price_30d": 2322734,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T00:41:16+00:00"
   },
   {
     "id": "ICN-LAX",
@@ -1287,9 +1287,9 @@
     "flag": "🇺🇸",
     "origin_city": "Seoul",
     "destination_city": "Los Angeles",
-    "sample_count": 624,
+    "sample_count": 610,
     "no_direct": false,
-    "last_collected_at": "2026-12-22T19:50:14+00:00",
+    "last_collected_at": "2026-12-24T02:01:09+00:00",
     "latest_price": 1103300,
     "latest_depart_date": "2026-12-23",
     "latest_return_date": "2026-12-31",
@@ -1300,9 +1300,9 @@
     "prev_price": 1278500,
     "min_price_30d": 1103300,
     "avg_price_30d": 1395853,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T02:02:53+00:00"
   },
   {
     "id": "ICN-JFK",
@@ -1315,7 +1315,7 @@
     "flag": "🇺🇸",
     "origin_city": "Seoul",
     "destination_city": "New York",
-    "sample_count": 588,
+    "sample_count": 574,
     "no_direct": false,
     "last_collected_at": "2026-12-22T11:36:59+00:00",
     "latest_price": 1419500,
@@ -1328,9 +1328,9 @@
     "prev_price": 1324700,
     "min_price_30d": 1178500,
     "avg_price_30d": 1478646,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T20:17:34+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "id": "ICN-SFO",
@@ -1343,7 +1343,7 @@
     "flag": "🇺🇸",
     "origin_city": "Seoul",
     "destination_city": "San Francisco",
-    "sample_count": 564,
+    "sample_count": 550,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:28:29+00:00",
     "latest_price": 1183300,
@@ -1356,9 +1356,9 @@
     "prev_price": 1082432,
     "min_price_30d": 940020,
     "avg_price_30d": 1300499,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "시간 예산 초과로 노선 일부만 수집",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "ICN-SEA",
@@ -1371,7 +1371,7 @@
     "flag": "🇺🇸",
     "origin_city": "Seoul",
     "destination_city": "Seattle",
-    "sample_count": 567,
+    "sample_count": 553,
     "no_direct": false,
     "last_collected_at": "2026-12-23T20:06:46+00:00",
     "latest_price": 1290083,
@@ -1384,9 +1384,9 @@
     "prev_price": 1948900,
     "min_price_30d": 1290083,
     "avg_price_30d": 1594759,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T20:07:33+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "ICN-HNL",
@@ -1399,9 +1399,9 @@
     "flag": "🇺🇸",
     "origin_city": "Seoul",
     "destination_city": "Honolulu",
-    "sample_count": 550,
+    "sample_count": 536,
     "no_direct": false,
-    "last_collected_at": "2026-12-23T00:50:23+00:00",
+    "last_collected_at": "2026-12-24T00:25:16+00:00",
     "latest_price": 1163700,
     "latest_depart_date": "2026-12-25",
     "latest_return_date": "2027-01-03",
@@ -1412,9 +1412,9 @@
     "prev_price": 1088100,
     "min_price_30d": 1085900,
     "avg_price_30d": 1468540,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T00:28:22+00:00"
   },
   {
     "id": "ICN-YVR",
@@ -1427,7 +1427,7 @@
     "flag": "🇨🇦",
     "origin_city": "Seoul",
     "destination_city": "Vancouver",
-    "sample_count": 566,
+    "sample_count": 552,
     "no_direct": false,
     "last_collected_at": "2026-12-21T07:57:49+00:00",
     "latest_price": 1115700,
@@ -1440,9 +1440,9 @@
     "prev_price": 1137941,
     "min_price_30d": 1015616,
     "avg_price_30d": 1441243,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T00:18:35+00:00"
   },
   {
     "id": "ICN-SYD",
@@ -1455,7 +1455,7 @@
     "flag": "🇦🇺",
     "origin_city": "Seoul",
     "destination_city": "Sydney",
-    "sample_count": 570,
+    "sample_count": 556,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:24:54+00:00",
     "latest_price": 758095,
@@ -1468,9 +1468,9 @@
     "prev_price": 1098650,
     "min_price_30d": 636067,
     "avg_price_30d": 1222780,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:01:37+00:00"
   },
   {
     "id": "ICN-IAO",
@@ -1483,7 +1483,7 @@
     "flag": "🇵🇭",
     "origin_city": "Seoul",
     "destination_city": "Sayak Airport",
-    "sample_count": 483,
+    "sample_count": 471,
     "no_direct": false,
     "last_collected_at": "2026-12-23T03:52:13+00:00",
     "latest_price": 496500,
@@ -1496,9 +1496,9 @@
     "prev_price": 508600,
     "min_price_30d": 496500,
     "avg_price_30d": 753717,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T21:49:32+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "ICN-LOP",
@@ -1511,7 +1511,7 @@
     "flag": "🇮🇩",
     "origin_city": "Seoul",
     "destination_city": "Lombok",
-    "sample_count": 231,
+    "sample_count": 221,
     "no_direct": false,
     "last_collected_at": "2026-11-01T18:17:31+00:00",
     "latest_price": 853642,
@@ -1525,8 +1525,8 @@
     "min_price_30d": null,
     "avg_price_30d": null,
     "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T19:15:55+00:00"
+    "collect_status_detail": "시간 예산 초과로 노선 일부만 수집",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "id": "ICN-KLO",
@@ -1539,7 +1539,7 @@
     "flag": "🇵🇭",
     "origin_city": "Seoul",
     "destination_city": "Kalibo",
-    "sample_count": 219,
+    "sample_count": 210,
     "no_direct": false,
     "last_collected_at": "2026-12-22T19:34:56+00:00",
     "latest_price": 562800,
@@ -1552,9 +1552,9 @@
     "prev_price": 622800,
     "min_price_30d": 517800,
     "avg_price_30d": 785657,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-24T01:59:34+00:00"
   },
   {
     "id": "ICN-TAG",
@@ -1567,7 +1567,7 @@
     "flag": "🇵🇭",
     "origin_city": "Seoul",
     "destination_city": "Bohol",
-    "sample_count": 1088,
+    "sample_count": 1060,
     "no_direct": false,
     "last_collected_at": "2026-12-23T01:28:10+00:00",
     "latest_price": 305124,
@@ -1580,9 +1580,9 @@
     "prev_price": 674823,
     "min_price_30d": 305124,
     "avg_price_30d": 528402,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:08:50+00:00"
   },
   {
     "id": "ICN-LGK",
@@ -1595,7 +1595,7 @@
     "flag": "🇲🇾",
     "origin_city": "Seoul",
     "destination_city": "Langkawi",
-    "sample_count": 495,
+    "sample_count": 481,
     "no_direct": false,
     "last_collected_at": "2026-12-23T00:50:34+00:00",
     "latest_price": 929000,
@@ -1608,9 +1608,9 @@
     "prev_price": 930200,
     "min_price_30d": 335600,
     "avg_price_30d": 935411,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-24T02:59:35+00:00"
   },
   {
     "id": "ICN-BNE",
@@ -1623,7 +1623,7 @@
     "flag": "🇦🇺",
     "origin_city": "Seoul",
     "destination_city": "Brisbane",
-    "sample_count": 452,
+    "sample_count": 444,
     "no_direct": false,
     "last_collected_at": "2026-12-07T22:19:17+00:00",
     "latest_price": 966804,
@@ -1636,9 +1636,9 @@
     "prev_price": 662763,
     "min_price_30d": 582385,
     "avg_price_30d": 1565562,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T00:21:51+00:00"
   },
   {
     "id": "ICN-AKL",
@@ -1651,7 +1651,7 @@
     "flag": "🇳🇿",
     "origin_city": "Seoul",
     "destination_city": "Auckland",
-    "sample_count": 1121,
+    "sample_count": 1096,
     "no_direct": false,
     "last_collected_at": "2026-12-23T20:38:50+00:00",
     "latest_price": 1408900,
@@ -1664,9 +1664,9 @@
     "prev_price": 991600,
     "min_price_30d": 836097,
     "avg_price_30d": 1649852,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-23T20:38:50+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "id": "ICN-YYZ",
@@ -1679,7 +1679,7 @@
     "flag": "🇨🇦",
     "origin_city": "Seoul",
     "destination_city": "Toronto",
-    "sample_count": 1310,
+    "sample_count": 1282,
     "no_direct": false,
     "last_collected_at": "2026-12-22T14:28:08+00:00",
     "latest_price": 1722744,
@@ -1692,9 +1692,9 @@
     "prev_price": 1425173,
     "min_price_30d": 1425173,
     "avg_price_30d": 2016368,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:52:41+00:00"
   },
   {
     "id": "ICN-ORD",
@@ -1707,7 +1707,7 @@
     "flag": "🇺🇸",
     "origin_city": "Seoul",
     "destination_city": "Chicago",
-    "sample_count": 1283,
+    "sample_count": 1256,
     "no_direct": false,
     "last_collected_at": "2026-12-23T13:19:44+00:00",
     "latest_price": 2280800,
@@ -1720,9 +1720,9 @@
     "prev_price": 2481500,
     "min_price_30d": 1439600,
     "avg_price_30d": 2247635,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:52:03+00:00"
   },
   {
     "id": "ICN-BUD",
@@ -1735,22 +1735,22 @@
     "flag": "🇭🇺",
     "origin_city": "Seoul",
     "destination_city": "Budapest, Hungary",
-    "sample_count": 958,
+    "sample_count": 938,
     "no_direct": false,
-    "last_collected_at": "2026-12-23T00:54:39+00:00",
-    "latest_price": 1229200,
-    "latest_depart_date": "2027-05-06",
-    "latest_return_date": "2027-05-14",
-    "dep_time": "08:10",
-    "arr_time": "16:55",
+    "last_collected_at": "2026-12-24T00:31:32+00:00",
+    "latest_price": 1198000,
+    "latest_depart_date": "2027-01-30",
+    "latest_return_date": "2027-02-14",
+    "dep_time": "10:40",
+    "arr_time": "19:10",
     "stops": "1",
-    "airline": "폴란드항공",
-    "prev_price": 779800,
+    "airline": "터키항공",
+    "prev_price": 1229200,
     "min_price_30d": 773800,
-    "avg_price_30d": 1451199,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "avg_price_30d": 1448589,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T00:38:25+00:00"
   },
   {
     "id": "ICN-AMS",
@@ -1763,7 +1763,7 @@
     "flag": "🇳🇱",
     "origin_city": "Seoul",
     "destination_city": "Amsterdam, Netherlands",
-    "sample_count": 1195,
+    "sample_count": 1171,
     "no_direct": false,
     "last_collected_at": "2026-12-23T12:50:33+00:00",
     "latest_price": 902300,
@@ -1776,9 +1776,9 @@
     "prev_price": 872100,
     "min_price_30d": 866300,
     "avg_price_30d": 1491978,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T03:34:30+00:00"
   },
   {
     "id": "ICN-MAD",
@@ -1791,7 +1791,7 @@
     "flag": "🇪🇸",
     "origin_city": "Seoul",
     "destination_city": "Madrid, Spain",
-    "sample_count": 795,
+    "sample_count": 780,
     "no_direct": false,
     "last_collected_at": "2026-12-23T02:18:57+00:00",
     "latest_price": 1097000,
@@ -1804,9 +1804,9 @@
     "prev_price": 866400,
     "min_price_30d": 865000,
     "avg_price_30d": 1588693,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T21:28:47+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T04:01:38+00:00"
   },
   {
     "id": "ICN-MXP",
@@ -1819,7 +1819,7 @@
     "flag": "🇮🇹",
     "origin_city": "Seoul",
     "destination_city": "Milan, Italy",
-    "sample_count": 808,
+    "sample_count": 789,
     "no_direct": false,
     "last_collected_at": "2026-12-22T19:37:01+00:00",
     "latest_price": 798800,
@@ -1832,9 +1832,9 @@
     "prev_price": 1197700,
     "min_price_30d": 798800,
     "avg_price_30d": 1468048,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T20:38:32+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "ICN-DYG",
@@ -1847,7 +1847,7 @@
     "flag": "🇨🇳",
     "origin_city": "Seoul",
     "destination_city": "Zhangjiajie",
-    "sample_count": 292,
+    "sample_count": 284,
     "no_direct": false,
     "last_collected_at": "2026-12-22T12:02:46+00:00",
     "latest_price": 841400,
@@ -1860,9 +1860,9 @@
     "prev_price": 891200,
     "min_price_30d": 656800,
     "avg_price_30d": 1144513,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:49:35+00:00"
   },
   {
     "id": "ICN-ISG",
@@ -1875,7 +1875,7 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Ishigaki",
-    "sample_count": 176,
+    "sample_count": 169,
     "no_direct": false,
     "last_collected_at": "2026-12-22T20:04:29+00:00",
     "latest_price": 743400,
@@ -1888,9 +1888,9 @@
     "prev_price": 563800,
     "min_price_30d": 511600,
     "avg_price_30d": 777830,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-23T21:38:49+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-24T03:59:07+00:00"
   },
   {
     "id": "ICN-TAK",
@@ -1903,7 +1903,7 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Takamatsu",
-    "sample_count": 313,
+    "sample_count": 304,
     "no_direct": false,
     "last_collected_at": "2026-12-22T22:33:52+00:00",
     "latest_price": 317000,
@@ -1916,9 +1916,9 @@
     "prev_price": 472000,
     "min_price_30d": 313700,
     "avg_price_30d": 499186,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:27+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T01:50:19+00:00"
   },
   {
     "id": "ICN-KMJ",
@@ -1931,7 +1931,7 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Kumamoto",
-    "sample_count": 335,
+    "sample_count": 325,
     "no_direct": false,
     "last_collected_at": "2026-12-20T07:54:30+00:00",
     "latest_price": 505100,
@@ -1944,9 +1944,9 @@
     "prev_price": 515200,
     "min_price_30d": 344600,
     "avg_price_30d": 503123,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-24T00:19:20+00:00"
   },
   {
     "id": "ICN-UKB",
@@ -1959,9 +1959,9 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Kobe",
-    "sample_count": 507,
+    "sample_count": 496,
     "no_direct": false,
-    "last_collected_at": "2026-12-23T01:43:36+00:00",
+    "last_collected_at": "2026-12-24T01:10:09+00:00",
     "latest_price": 361400,
     "latest_depart_date": "2027-05-11",
     "latest_return_date": "2027-05-14",
@@ -1972,9 +1972,9 @@
     "prev_price": 489200,
     "min_price_30d": 361400,
     "avg_price_30d": 564162,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-23T18:57:02+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T01:11:53+00:00"
   },
   {
     "id": "ICN-KMI",
@@ -1987,9 +1987,9 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Miyazaki",
-    "sample_count": 229,
+    "sample_count": 222,
     "no_direct": false,
-    "last_collected_at": "2026-12-21T03:18:13+00:00",
+    "last_collected_at": "2026-12-24T00:31:06+00:00",
     "latest_price": 686100,
     "latest_depart_date": "2027-02-07",
     "latest_return_date": "2027-02-10",
@@ -2000,8 +2000,8 @@
     "prev_price": 580300,
     "min_price_30d": 365300,
     "avg_price_30d": 604764,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-23T22:45:35+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-24T00:31:27+00:00"
   }
 ]
