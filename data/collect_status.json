@@ -1,172 +1,179 @@
 {
-  "updated_at": "2026-12-26T23:51:48+00:00",
+  "updated_at": "2026-12-27T09:16:40+00:00",
   "routes": {
     "ICN-LHR": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:40:36+00:00"
     },
     "ICN-FCO": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
-    },
-    "ICN-BCN": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-PRG": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:11:41+00:00"
-    },
-    "ICN-VIE": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-IST": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:50:57+00:00"
-    },
-    "ICN-FRA": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
-    },
-    "ICN-ZRH": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
-    },
-    "ICN-NRT": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:11:41+00:00"
-    },
-    "ICN-KIX": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-DAD": {
       "status": "parse_zero",
       "detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-      "attempts": 32,
+      "attempts": 31,
       "ok": 0,
       "rows": 0,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:34:28+00:00"
+      "last_attempt_at": "2026-12-27T06:09:28+00:00"
     },
-    "ICN-DPS": {
+    "ICN-BCN": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:07:16+00:00"
+    },
+    "ICN-PRG": {
       "status": "skipped_budget",
       "detail": "시간 예산 초과로 이번 런에서 건너뜀",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
     },
-    "ICN-ULN": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:23:07+00:00"
-    },
-    "ICN-PVG": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-TPE": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-KHH": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-PQC": {
+    "ICN-VIE": {
       "status": "ok",
       "detail": "",
-      "attempts": 11,
+      "attempts": 31,
       "ok": 3,
-      "rows": 4,
+      "rows": 3,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
+      "last_attempt_at": "2026-12-27T07:38:35+00:00"
     },
-    "ICN-GUM": {
+    "ICN-IST": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
+    },
+    "ICN-FRA": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 3,
+      "rows": 3,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:07:30+00:00"
+    },
+    "ICN-ZRH": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:46:45+00:00"
+    },
+    "ICN-NRT": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-KIX": {
       "status": "ok",
       "detail": "",
       "attempts": 32,
       "ok": 1,
       "rows": 1,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:23:51+00:00"
+      "last_attempt_at": "2026-12-27T06:08:19+00:00"
     },
-    "ICN-SHI": {
+    "ICN-DAD": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
-    "ICN-KBV": {
+    "ICN-DPS": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:29:01+00:00"
+    },
+    "ICN-ULN": {
+      "status": "parse_zero",
+      "detail": "시간 예산 초과로 노선 일부만 수집",
+      "attempts": 12,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-PVG": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 9,
+      "rows": 9,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:54:41+00:00"
+    },
+    "ICN-TPE": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:14:02+00:00"
+    },
+    "ICN-KHH": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 5,
+      "rows": 6,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:27:51+00:00"
+    },
+    "ICN-PQC": {
       "status": "skipped_budget",
       "detail": "시간 예산 초과로 이번 런에서 건너뜀",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-GUM": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-SHI": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T05:45:59+00:00"
+    },
+    "ICN-KBV": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:49:25+00:00"
     },
     "ICN-ATH": {
       "status": "skipped_blocked",
@@ -174,193 +181,195 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-CDG": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:50:51+00:00"
+    },
+    "ICN-FUK": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
-    "ICN-FUK": {
+    "ICN-CTS": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:02:49+00:00"
+    },
+    "ICN-OKA": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 11,
+      "rows": 11,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T05:35:02+00:00"
+    },
+    "ICN-NGO": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:06:03+00:00"
+    },
+    "ICN-HKG": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
+    },
+    "ICN-MFM": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
+    },
+    "ICN-PEK": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:25:18+00:00"
+    },
+    "ICN-TAO": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
+    },
+    "ICN-BKK": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 4,
+      "rows": 4,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:27:04+00:00"
+    },
+    "ICN-HKT": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-CNX": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
+    },
+    "ICN-SGN": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
+    },
+    "ICN-HAN": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:28:00+00:00"
+    },
+    "ICN-CXR": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:50:28+00:00"
+    },
+    "ICN-CEB": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 7,
+      "rows": 9,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:46:43+00:00"
+    },
+    "ICN-MNL": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-KUL": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
+    },
+    "ICN-BKI": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
+    },
+    "ICN-SIN": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T05:57:15+00:00"
+    },
+    "ICN-REP": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 1,
+      "rows": 1,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T05:47:38+00:00"
+    },
+    "ICN-SPN": {
       "status": "ok",
       "detail": "",
       "attempts": 32,
       "ok": 2,
       "rows": 2,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:06:43+00:00"
-    },
-    "ICN-CTS": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
-    },
-    "ICN-OKA": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-NGO": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-HKG": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:13:04+00:00"
-    },
-    "ICN-MFM": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 6,
-      "rows": 7,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:00:48+00:00"
-    },
-    "ICN-PEK": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-TAO": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:12:23+00:00"
-    },
-    "ICN-BKK": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
-    },
-    "ICN-HKT": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 31,
-      "ok": 13,
-      "rows": 19,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:40:25+00:00"
-    },
-    "ICN-CNX": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 6,
-      "rows": 8,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:00:33+00:00"
-    },
-    "ICN-SGN": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 30,
-      "ok": 3,
-      "rows": 3,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:31:53+00:00"
-    },
-    "ICN-HAN": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-CXR": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
-    },
-    "ICN-CEB": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
-    },
-    "ICN-MNL": {
-      "status": "parse_zero",
-      "detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:44:32+00:00"
-    },
-    "ICN-KUL": {
-      "status": "parse_zero",
-      "detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:44:34+00:00"
-    },
-    "ICN-BKI": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 31,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:49:39+00:00"
-    },
-    "ICN-SIN": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-REP": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-SPN": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T05:56:24+00:00"
     },
     "ICN-ALA": {
       "status": "skipped_blocked",
@@ -368,117 +377,119 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-LIS": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 4,
+      "rows": 4,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:58:11+00:00"
+    },
+    "ICN-LAX": {
       "status": "skipped_budget",
       "detail": "시간 예산 초과로 이번 런에서 건너뜀",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
-    },
-    "ICN-LAX": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:28:51+00:00"
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
     },
     "ICN-JFK": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 4,
+      "rows": 4,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:07:04+00:00"
+    },
+    "ICN-SFO": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
+    },
+    "ICN-SEA": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
-    },
-    "ICN-SFO": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:02:01+00:00"
-    },
-    "ICN-SEA": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 32,
-      "ok": 0,
-      "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:28:16+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-HNL": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:39:48+00:00"
     },
     "ICN-YVR": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:58:56+00:00"
+    },
+    "ICN-SYD": {
       "status": "ok",
       "detail": "",
-      "attempts": 32,
+      "attempts": 31,
       "ok": 1,
       "rows": 1,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:11:59+00:00"
+      "last_attempt_at": "2026-12-27T07:17:59+00:00"
     },
-    "ICN-SYD": {
+    "ICN-IAO": {
       "status": "skipped_budget",
       "detail": "시간 예산 초과로 이번 런에서 건너뜀",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
-    },
-    "ICN-IAO": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 3,
-      "rows": 3,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:17:15+00:00"
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
     },
     "ICN-BNE": {
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
+    },
+    "ICN-AKL": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 10,
+      "rows": 13,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T07:06:01+00:00"
+    },
+    "ICN-YYZ": {
       "status": "ok",
       "detail": "",
       "attempts": 21,
       "ok": 1,
       "rows": 1,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
-    },
-    "ICN-AKL": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
-    },
-    "ICN-YYZ": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-ORD": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
+      "status": "ok",
+      "detail": "",
+      "attempts": 31,
+      "ok": 3,
+      "rows": 3,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:29:05+00:00"
     },
     "ICN-BUD": {
       "status": "skipped_blocked",
@@ -486,102 +497,102 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-AMS": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
+      "status": "parse_zero",
+      "detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+      "attempts": 30,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:50:56+00:00"
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:29:56+00:00"
     },
     "ICN-MAD": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 1,
-      "rows": 1,
+      "status": "parse_zero",
+      "detail": "시간 예산 초과로 노선 일부만 수집",
+      "attempts": 9,
+      "ok": 0,
+      "rows": 0,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:55:49+00:00"
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
     },
     "ICN-MXP": {
-      "status": "skipped_budget",
-      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
-      "attempts": 0,
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 30,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T08:48:06+00:00"
     },
     "ICN-DYG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 1,
-      "rows": 1,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:55:42+00:00"
-    },
-    "ICN-ISG": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 12,
-      "rows": 12,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T22:39:58+00:00"
-    },
-    "ICN-TAK": {
-      "status": "ok",
-      "detail": "",
-      "attempts": 32,
-      "ok": 2,
-      "rows": 2,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:34:09+00:00"
-    },
-    "ICN-KMJ": {
       "status": "skipped_budget",
       "detail": "시간 예산 초과로 이번 런에서 건너뜀",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T23:51:29+00:00"
+      "last_attempt_at": "2026-12-27T09:15:59+00:00"
     },
-    "ICN-UKB": {
+    "ICN-ISG": {
       "status": "skipped_blocked",
       "detail": "연속 차단 감지로 런 조기 중단",
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
+    },
+    "ICN-TAK": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T09:10:06+00:00"
+    },
+    "ICN-KMJ": {
+      "status": "ok",
+      "detail": "",
+      "attempts": 32,
+      "ok": 10,
+      "rows": 10,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T05:34:45+00:00"
+    },
+    "ICN-UKB": {
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 32,
+      "ok": 0,
+      "rows": 0,
+      "implausible": 0,
+      "last_attempt_at": "2026-12-27T06:51:47+00:00"
     },
     "ICN-TAG": {
-      "status": "blocked",
-      "detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
-      "attempts": 5,
+      "status": "parse_zero",
+      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+      "attempts": 31,
       "ok": 0,
       "rows": 0,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T09:11:51+00:00"
     },
     "ICN-KLO": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 31,
+      "status": "skipped_blocked",
+      "detail": "연속 차단 감지로 런 조기 중단",
+      "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:22:28+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-LOP": {
-      "status": "parse_zero",
-      "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-      "attempts": 31,
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "implausible": 0,
-      "last_attempt_at": "2026-12-26T23:22:15+00:00"
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
     },
     "ICN-LGK": {
       "status": "skipped_blocked",
@@ -589,24 +600,24 @@
       "attempts": 0,
       "ok": 0,
       "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T07:51:19+00:00"
     },
     "ICN-KMI": {
+      "status": "skipped_budget",
+      "detail": "시간 예산 초과로 이번 런에서 건너뜀",
+      "attempts": 0,
+      "ok": 0,
+      "rows": 0,
+      "last_attempt_at": "2026-12-27T09:16:25+00:00"
+    },
+    "GMP-HND": {
       "status": "parse_zero",
       "detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
       "attempts": 32,
       "ok": 0,
       "rows": 0,
       "implausible": 0,
-      "last_attempt_at": "2026-12-26T21:17:47+00:00"
-    },
-    "GMP-HND": {
-      "status": "skipped_blocked",
-      "detail": "연속 차단 감지로 런 조기 중단",
-      "attempts": 0,
-      "ok": 0,
-      "rows": 0,
-      "last_attempt_at": "2026-12-26T20:04:08+00:00"
+      "last_attempt_at": "2026-12-27T05:58:38+00:00"
     }
   }
 }
