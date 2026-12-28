@@ -22,9 +22,9 @@
     "prev_price": 296961,
     "min_price_30d": 295983,
     "avg_price_30d": 383351,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "GMP",
@@ -49,9 +49,9 @@
     "prev_price": 531500,
     "min_price_30d": 531500,
     "avg_price_30d": 623019,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T06:27:54+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "origin": "ICN",
@@ -78,7 +78,7 @@
     "avg_price_30d": 406776,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -92,7 +92,7 @@
     "max_stops": 1,
     "sample_count": 1975,
     "no_direct": false,
-    "last_collected_at": "2026-12-27T23:39:24+00:00",
+    "last_collected_at": "2026-12-28T19:21:57+00:00",
     "latest_price": 330956,
     "latest_depart_date": "2027-05-10",
     "latest_return_date": "2027-05-14",
@@ -103,9 +103,9 @@
     "prev_price": 1007242,
     "min_price_30d": 278363,
     "avg_price_30d": 571381,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T19:25:24+00:00"
   },
   {
     "origin": "ICN",
@@ -132,7 +132,7 @@
     "avg_price_30d": 883601,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -160,7 +160,7 @@
     "avg_price_30d": 1140004,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -187,7 +187,7 @@
     "avg_price_30d": 640029,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -214,7 +214,7 @@
     "avg_price_30d": 493781,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -241,7 +241,7 @@
     "avg_price_30d": 362701,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -266,9 +266,9 @@
     "prev_price": 399100,
     "min_price_30d": 280233,
     "avg_price_30d": 496015,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "id": "ICN-PQC",
@@ -296,7 +296,7 @@
     "avg_price_30d": 611334,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-GUM",
@@ -322,9 +322,9 @@
     "prev_price": 507600,
     "min_price_30d": 466900,
     "avg_price_30d": 786878,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-28T08:29:18+00:00"
+    "collect_status": "skipped_blocked",
+    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-SHI",
@@ -350,9 +350,9 @@
     "prev_price": 681300,
     "min_price_30d": 394500,
     "avg_price_30d": 759954,
-    "collect_status": "blocked",
-    "collect_status_detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "id": "ICN-KBV",
@@ -378,9 +378,9 @@
     "prev_price": 1817793,
     "min_price_30d": 591464,
     "avg_price_30d": 944203,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T20:09:13+00:00"
   },
   {
     "id": "ICN-ATH",
@@ -406,9 +406,9 @@
     "prev_price": 950600,
     "min_price_30d": 829618,
     "avg_price_30d": 1162743,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-28T07:55:56+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "id": "ICN-CDG",
@@ -434,9 +434,9 @@
     "prev_price": 2823700,
     "min_price_30d": 917100,
     "avg_price_30d": 1726381,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-28T20:21:01+00:00"
   },
   {
     "origin": "ICN",
@@ -461,9 +461,9 @@
     "prev_price": 543100,
     "min_price_30d": 332700,
     "avg_price_30d": 477218,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T19:58:48+00:00"
   },
   {
     "origin": "ICN",
@@ -488,9 +488,9 @@
     "prev_price": 818000,
     "min_price_30d": 455800,
     "avg_price_30d": 753390,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T07:00:06+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "origin": "ICN",
@@ -515,9 +515,9 @@
     "prev_price": 955043,
     "min_price_30d": 374200,
     "avg_price_30d": 654049,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T22:34:30+00:00"
   },
   {
     "origin": "ICN",
@@ -542,9 +542,9 @@
     "prev_price": 812700,
     "min_price_30d": 259651,
     "avg_price_30d": 468045,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "origin": "ICN",
@@ -571,7 +571,7 @@
     "avg_price_30d": 425784,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -598,7 +598,7 @@
     "avg_price_30d": 664602,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -623,9 +623,9 @@
     "prev_price": 314400,
     "min_price_30d": 304000,
     "avg_price_30d": 385307,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-    "last_attempt_at": "2026-12-28T07:11:27+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -650,9 +650,9 @@
     "prev_price": 272600,
     "min_price_30d": 258000,
     "avg_price_30d": 378068,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T09:36:13+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "origin": "ICN",
@@ -679,7 +679,7 @@
     "avg_price_30d": 635341,
     "collect_status": "skipped_budget",
     "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -704,9 +704,9 @@
     "prev_price": 500000,
     "min_price_30d": 412800,
     "avg_price_30d": 766859,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T08:51:30+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "origin": "ICN",
@@ -731,9 +731,9 @@
     "prev_price": 531000,
     "min_price_30d": 437908,
     "avg_price_30d": 697074,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -758,9 +758,9 @@
     "prev_price": 455826,
     "min_price_30d": 283541,
     "avg_price_30d": 514096,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T22:10:54+00:00"
   },
   {
     "origin": "ICN",
@@ -787,7 +787,7 @@
     "avg_price_30d": 497210,
     "collect_status": "skipped_budget",
     "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -812,9 +812,9 @@
     "prev_price": 528059,
     "min_price_30d": 283541,
     "avg_price_30d": 664086,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:50:20+00:00"
   },
   {
     "origin": "ICN",
@@ -841,7 +841,7 @@
     "avg_price_30d": 556404,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -853,22 +853,22 @@
     "destination_city": "Manila",
     "min_nights": 4,
     "max_stops": 1,
-    "sample_count": 1394,
+    "sample_count": 1395,
     "no_direct": false,
-    "last_collected_at": "2026-12-24T20:48:16+00:00",
-    "latest_price": 552100,
-    "latest_depart_date": "2027-09-11",
-    "latest_return_date": "2027-09-19",
-    "dep_time": "21:35",
-    "arr_time": "05:20+1",
+    "last_collected_at": "2026-12-28T19:26:28+00:00",
+    "latest_price": 459800,
+    "latest_depart_date": "2027-01-30",
+    "latest_return_date": "2027-02-09",
+    "dep_time": "06:45",
+    "arr_time": "01:35+1",
     "stops": "1",
-    "airline": "세부퍼시픽",
-    "prev_price": 318000,
+    "airline": "홍콩 익스프레스항공",
+    "prev_price": 552100,
     "min_price_30d": 311500,
-    "avg_price_30d": 486326,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "avg_price_30d": 486210,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T19:47:19+00:00"
   },
   {
     "origin": "ICN",
@@ -893,9 +893,9 @@
     "prev_price": 420600,
     "min_price_30d": 384100,
     "avg_price_30d": 606070,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-28T20:43:37+00:00"
   },
   {
     "origin": "ICN",
@@ -922,7 +922,7 @@
     "avg_price_30d": 757355,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -947,9 +947,9 @@
     "prev_price": 560847,
     "min_price_30d": 392889,
     "avg_price_30d": 709234,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T19:25:31+00:00"
   },
   {
     "origin": "ICN",
@@ -974,9 +974,9 @@
     "prev_price": 802500,
     "min_price_30d": 373132,
     "avg_price_30d": 684869,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T06:16:43+00:00"
+    "collect_status": "skipped_blocked",
+    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -1001,9 +1001,9 @@
     "prev_price": 967100,
     "min_price_30d": 537400,
     "avg_price_30d": 1368311,
-    "collect_status": "blocked",
-    "collect_status_detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -1028,9 +1028,9 @@
     "prev_price": 860300,
     "min_price_30d": 658994,
     "avg_price_30d": 1018605,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T08:18:12+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -1055,9 +1055,9 @@
     "prev_price": 2078700,
     "min_price_30d": 1488800,
     "avg_price_30d": 1841888,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
+    "last_attempt_at": "2026-12-28T20:20:14+00:00"
   },
   {
     "origin": "ICN",
@@ -1082,9 +1082,9 @@
     "prev_price": 1356200,
     "min_price_30d": 1229100,
     "avg_price_30d": 1905233,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T06:38:56+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -1111,7 +1111,7 @@
     "avg_price_30d": 2102561,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -1138,7 +1138,7 @@
     "avg_price_30d": 1494984,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "origin": "ICN",
@@ -1163,9 +1163,9 @@
     "prev_price": 1457200,
     "min_price_30d": 871800,
     "avg_price_30d": 1384349,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "origin": "ICN",
@@ -1190,9 +1190,9 @@
     "prev_price": 846600,
     "min_price_30d": 765900,
     "avg_price_30d": 1210097,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:05:49+00:00"
   },
   {
     "origin": "ICN",
@@ -1217,9 +1217,9 @@
     "prev_price": 1092900,
     "min_price_30d": 702100,
     "avg_price_30d": 1439098,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:28:06+00:00"
   },
   {
     "origin": "ICN",
@@ -1244,9 +1244,9 @@
     "prev_price": 1971500,
     "min_price_30d": 861000,
     "avg_price_30d": 1485655,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:04:41+00:00"
   },
   {
     "id": "ICN-LIS",
@@ -1272,9 +1272,9 @@
     "prev_price": 1878600,
     "min_price_30d": 1503300,
     "avg_price_30d": 2322734,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "시간 예산 초과로 노선 일부만 수집",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "id": "ICN-LAX",
@@ -1300,9 +1300,9 @@
     "prev_price": 1278500,
     "min_price_30d": 1103300,
     "avg_price_30d": 1395853,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "id": "ICN-JFK",
@@ -1330,7 +1330,7 @@
     "avg_price_30d": 1465765,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-SFO",
@@ -1356,9 +1356,9 @@
     "prev_price": 1183300,
     "min_price_30d": 940020,
     "avg_price_30d": 1301187,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:15:42+00:00"
   },
   {
     "id": "ICN-SEA",
@@ -1386,7 +1386,7 @@
     "avg_price_30d": 1594759,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-HNL",
@@ -1412,9 +1412,9 @@
     "prev_price": 1253700,
     "min_price_30d": 1085900,
     "avg_price_30d": 1457668,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T06:49:02+00:00"
+    "collect_status": "skipped_blocked",
+    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-YVR",
@@ -1440,9 +1440,9 @@
     "prev_price": 1700112,
     "min_price_30d": 1015616,
     "avg_price_30d": 1441409,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T19:03:39+00:00"
   },
   {
     "id": "ICN-SYD",
@@ -1470,7 +1470,7 @@
     "avg_price_30d": 1225314,
     "collect_status": "skipped_budget",
     "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "id": "ICN-IAO",
@@ -1485,7 +1485,7 @@
     "destination_city": "Sayak Airport",
     "sample_count": 431,
     "no_direct": false,
-    "last_collected_at": "2026-12-26T20:59:05+00:00",
+    "last_collected_at": "2026-12-28T19:44:13+00:00",
     "latest_price": 645500,
     "latest_depart_date": "2027-05-07",
     "latest_return_date": "2027-05-16",
@@ -1496,9 +1496,9 @@
     "prev_price": 496500,
     "min_price_30d": 496500,
     "avg_price_30d": 763605,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T19:47:42+00:00"
   },
   {
     "id": "ICN-LOP",
@@ -1524,9 +1524,9 @@
     "prev_price": 856755,
     "min_price_30d": null,
     "avg_price_30d": null,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "blocked",
+    "collect_status_detail": "차단 의심 문구 감지: '비정상적인 트래픽'",
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-KLO",
@@ -1541,7 +1541,7 @@
     "destination_city": "Kalibo",
     "sample_count": 176,
     "no_direct": false,
-    "last_collected_at": "2026-12-24T19:32:05+00:00",
+    "last_collected_at": "2026-12-28T20:41:21+00:00",
     "latest_price": 667800,
     "latest_depart_date": "2027-02-20",
     "latest_return_date": "2027-03-01",
@@ -1552,9 +1552,9 @@
     "prev_price": 562800,
     "min_price_30d": 517800,
     "avg_price_30d": 786989,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T20:42:24+00:00"
   },
   {
     "id": "ICN-TAG",
@@ -1580,9 +1580,9 @@
     "prev_price": 674823,
     "min_price_30d": 305124,
     "avg_price_30d": 528402,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T19:14:19+00:00"
   },
   {
     "id": "ICN-LGK",
@@ -1608,9 +1608,9 @@
     "prev_price": 930200,
     "min_price_30d": 335600,
     "avg_price_30d": 935411,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
-    "last_attempt_at": "2026-12-28T07:33:40+00:00"
+    "collect_status": "skipped_blocked",
+    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-BNE",
@@ -1623,22 +1623,22 @@
     "flag": "🇦🇺",
     "origin_city": "Seoul",
     "destination_city": "Brisbane",
-    "sample_count": 411,
+    "sample_count": 412,
     "no_direct": false,
-    "last_collected_at": "2026-12-26T23:50:35+00:00",
-    "latest_price": 1169664,
-    "latest_depart_date": "2027-05-08",
-    "latest_return_date": "2027-05-16",
-    "dep_time": "21:30",
-    "arr_time": "08:05+1",
+    "last_collected_at": "2026-12-28T22:19:57+00:00",
+    "latest_price": 1274700,
+    "latest_depart_date": "2027-05-29",
+    "latest_return_date": "2027-06-06",
+    "dep_time": "20:05",
+    "arr_time": "06:45+1",
     "stops": "0",
-    "airline": "젯스타",
-    "prev_price": 966804,
+    "airline": "대한항공",
+    "prev_price": 1169664,
     "min_price_30d": 582385,
-    "avg_price_30d": 1553565,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "avg_price_30d": 1545363,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T22:21:07+00:00"
   },
   {
     "id": "ICN-AKL",
@@ -1666,7 +1666,7 @@
     "avg_price_30d": 1628728,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-YYZ",
@@ -1692,9 +1692,9 @@
     "prev_price": 1685038,
     "min_price_30d": 1370574,
     "avg_price_30d": 2013960,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:43:10+00:00"
   },
   {
     "id": "ICN-ORD",
@@ -1720,9 +1720,9 @@
     "prev_price": 2280800,
     "min_price_30d": 1439600,
     "avg_price_30d": 2261315,
-    "collect_status": "ok",
-    "collect_status_detail": "",
-    "last_attempt_at": "2026-12-28T09:25:08+00:00"
+    "collect_status": "skipped_blocked",
+    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-BUD",
@@ -1748,9 +1748,9 @@
     "prev_price": 1229200,
     "min_price_30d": 773800,
     "avg_price_30d": 1448589,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:37:51+00:00"
   },
   {
     "id": "ICN-AMS",
@@ -1778,7 +1778,7 @@
     "avg_price_30d": 1491134,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-MAD",
@@ -1806,7 +1806,7 @@
     "avg_price_30d": 1588693,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-MXP",
@@ -1834,7 +1834,7 @@
     "avg_price_30d": 1475165,
     "collect_status": "skipped_blocked",
     "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "last_attempt_at": "2026-12-28T18:55:24+00:00"
   },
   {
     "id": "ICN-DYG",
@@ -1860,9 +1860,9 @@
     "prev_price": 841400,
     "min_price_30d": 656800,
     "avg_price_30d": 1091945,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T22:12:34+00:00"
   },
   {
     "id": "ICN-ISG",
@@ -1877,7 +1877,7 @@
     "destination_city": "Ishigaki",
     "sample_count": 142,
     "no_direct": false,
-    "last_collected_at": "2026-12-26T22:39:58+00:00",
+    "last_collected_at": "2026-12-28T22:20:17+00:00",
     "latest_price": 707400,
     "latest_depart_date": "2027-05-02",
     "latest_return_date": "2027-05-07",
@@ -1888,9 +1888,9 @@
     "prev_price": 743400,
     "min_price_30d": 511600,
     "avg_price_30d": 771427,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T22:23:24+00:00"
   },
   {
     "id": "ICN-TAK",
@@ -1916,9 +1916,9 @@
     "prev_price": 317000,
     "min_price_30d": 313700,
     "avg_price_30d": 503917,
-    "collect_status": "skipped_budget",
-    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
-    "last_attempt_at": "2026-12-28T09:45:01+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T21:48:52+00:00"
   },
   {
     "id": "ICN-KMJ",
@@ -1944,9 +1944,9 @@
     "prev_price": 574700,
     "min_price_30d": 344600,
     "avg_price_30d": 503139,
-    "collect_status": "parse_zero",
-    "collect_status_detail": "결과 리스트가 렌더되지 않음 (느린 로드/빈 응답)",
-    "last_attempt_at": "2026-12-28T09:02:41+00:00"
+    "collect_status": "skipped_budget",
+    "collect_status_detail": "시간 예산 초과로 이번 런에서 건너뜀",
+    "last_attempt_at": "2026-12-28T22:42:09+00:00"
   },
   {
     "id": "ICN-UKB",
@@ -1959,22 +1959,22 @@
     "flag": "🇯🇵",
     "origin_city": "Seoul",
     "destination_city": "Kobe",
-    "sample_count": 447,
+    "sample_count": 448,
     "no_direct": false,
-    "last_collected_at": "2026-12-24T21:45:46+00:00",
-    "latest_price": 564000,
-    "latest_depart_date": "2027-08-13",
-    "latest_return_date": "2027-08-17",
+    "last_collected_at": "2026-12-28T20:27:47+00:00",
+    "latest_price": 829723,
+    "latest_depart_date": "2027-02-06",
+    "latest_return_date": "2027-02-10",
     "dep_time": "15:50",
-    "arr_time": "17:45",
+    "arr_time": "17:40",
     "stops": "0",
     "airline": "대한항공",
-    "prev_price": 361400,
+    "prev_price": 564000,
     "min_price_30d": 361400,
-    "avg_price_30d": 568432,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:58:23+00:00"
+    "avg_price_30d": 573991,
+    "collect_status": "ok",
+    "collect_status_detail": "",
+    "last_attempt_at": "2026-12-28T20:31:23+00:00"
   },
   {
     "id": "ICN-KMI",
@@ -2000,8 +2000,8 @@
     "prev_price": 580300,
     "min_price_30d": 365300,
     "avg_price_30d": 604764,
-    "collect_status": "skipped_blocked",
-    "collect_status_detail": "연속 차단 감지로 런 조기 중단",
-    "last_attempt_at": "2026-12-28T05:56:29+00:00"
+    "collect_status": "parse_zero",
+    "collect_status_detail": "li 13개 중 ₩ 가격 없음 (통화/로케일 또는 파서 확인)",
+    "last_attempt_at": "2026-12-28T20:09:54+00:00"
   }
 ]
